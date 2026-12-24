@@ -1,255 +1,2827 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><link rel="shortcut icon" href="Снимок экрана 2026-12-21 163654.png" type="image/x-icon"><script>try{if(localStorage.getItem("pulse-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Пульс — справочник врача RMRP</title><style>
-:root{--ink:#302a29;--muted:#6d605c;--green:#b4232d;--line:#e9dfd9;--cream:#faf7f2}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fbf9f5;color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}a{color:inherit}button,input{font:inherit}button{cursor:pointer}header{background:#f3ede5;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5} .bar{max-width:1260px;margin:auto;padding:13px 30px;display:flex;align-items:center;gap:24px}.brand{font-weight:850;font-size:21px;text-decoration:none;letter-spacing:-.7px}.brand i{font-style:normal;background:var(--green);color:white;padding:2px 9px;border-radius:8px;margin-right:8px}nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;font-size:14px;font-weight:650;color:#594b47}nav a:hover{color:var(--green)}.shell{max-width:1260px;margin:auto;padding:0 30px}.hero{background:#f3ede5;padding:74px 0 62px;overflow:hidden}.herogrid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}.eyebrow{font-size:12px;letter-spacing:.16em;font-weight:800;color:#a82b32;text-transform:uppercase}.hero h1{font-family:Georgia,serif;font-weight:500;line-height:1.02;font-size:clamp(48px,6.3vw,82px);letter-spacing:-.055em;margin:19px 0}.hero h1 em{color:var(--green);font-weight:400}.hero p{max-width:580px;color:#665550;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn{display:inline-block;text-decoration:none;border:1px solid var(--green);border-radius:8px;padding:11px 18px;font-weight:700;color:var(--green);background:transparent}.btn.primary{background:var(--green);color:white}.illustration{min-height:320px;position:relative;display:grid;place-items:center}.ring{width:300px;height:300px;border:1px solid #d7b4ab;border-radius:50%;position:absolute}.ring:after{content:'';position:absolute;inset:23px;border:1px solid #ead4cd;border-radius:50%}.cross{font-size:160px;font-weight:300;line-height:1;color:#bd2931;z-index:1}.float{position:absolute;background:#fff;padding:13px 17px;border-radius:12px;box-shadow:0 10px 32px #6c2f2c20;font-size:13px;font-weight:700;z-index:2}.float.one{top:45px;right:5px}.float.two{bottom:42px;left:2px}.strip{display:flex;gap:30px;flex-wrap:wrap;padding:16px 0;color:#71615b;font-size:14px}.strip strong{color:var(--ink)}section{padding:68px 0;border-top:1px solid var(--line);scroll-margin-top:70px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:25px}h2{font-family:Georgia,serif;font-size:clamp(32px,4vw,47px);letter-spacing:-.035em;font-weight:500;line-height:1.1;margin:8px 0}h3{margin:0;font-size:19px;line-height:1.25}.sub{color:var(--muted);max-width:560px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}.card p{color:#6b5b56;margin:9px 0}.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--green);background:#fcebea;padding:4px 9px;border-radius:5px;margin-bottom:15px}.code{background:#faf4ef;border-left:3px solid #cf7777;padding:12px 14px;border-radius:4px;color:#6f3030;margin:13px 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}.copy{border:1px solid #e3ceca;background:white;border-radius:7px;padding:7px 12px;color:#a4242c;font-size:14px;font-weight:700}.copy:hover{background:#fff0ee}.search{max-width:360px;width:100%;padding:12px 14px;border:1px solid #dbc9c3;background:white;border-radius:8px;color:var(--ink)}.filter{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}.filter button{background:white;border:1px solid #e3d3cc;border-radius:50px;padding:7px 14px;color:#634642}.filter button.active{background:#98212a;color:#fff;border-color:#98212a}.wide{grid-column:span 2}.note{background:#fbedea;border-radius:12px;padding:18px 22px;color:#6f3432;margin-top:20px}.rules{display:grid;grid-template-columns:1fr 1fr;gap:14px}.rules ul{padding-left:20px;color:#65534e}.rules li{margin:8px 0}.source a{color:var(--green);font-weight:650}.source p{font-size:14px}footer{background:#502a29;color:#f0d9d2;padding:36px 0}footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer strong{color:white}#empty{display:none;padding:24px;color:var(--muted)}@media(max-width:800px){nav{overflow:auto;gap:16px}nav a{white-space:nowrap}.bar{padding:10px 18px;display:block}.brand{display:block;margin-bottom:5px}.shell{padding:0 18px}.herogrid{grid-template-columns:1fr}.illustration{display:none}.hero{padding:50px 0}.grid{grid-template-columns:1fr 1fr}.wide{grid-column:auto}.sectionhead{display:block}.search{margin-top:16px;max-width:none}.rules{grid-template-columns:1fr}}@media(max-width:520px){.grid{grid-template-columns:1fr}.hero h1{font-size:48px}section{padding:48px 0}}
-.procedure{margin:22px 0}.procedure h3{margin-bottom:5px}.stepheading{margin:21px 0 8px;color:#7a5a55;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.07em}.line{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #eee5e0}.line span{flex:1;white-space:pre-wrap;overflow-wrap:anywhere}.line button{flex:none}.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:white;margin-top:18px}table{width:100%;border-collapse:collapse;min-width:620px}th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f3ede5;color:#714541}tr:last-child td{border-bottom:0}#medicine-search{margin-top:20px}@media(max-width:520px){.line{align-items:flex-start}.line button{padding:7px;font-size:13px}}
-.menu-toggle{display:none}
-@media(max-width:800px){
- .bar{display:flex;flex-wrap:wrap;justify-content:space-between;padding:11px 18px;gap:0;position:relative}
- .brand{margin:0}.menu-toggle{display:flex;align-items:center;gap:10px;border:1px solid #d7bdb5;background:#fff;color:#98212a;border-radius:9px;padding:8px 12px;font-weight:700;min-height:44px}
- nav{display:none;position:absolute;top:calc(100% - 1px);left:0;right:0;margin:0;padding:12px 18px 18px;background:#f3ede5;box-shadow:0 10px 24px #71352f20;overflow:visible;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;max-height:calc(100vh - 60px);overflow-y:auto}
- nav.is-open{display:grid}nav a{font-size:15px;white-space:normal;background:#fff;border:1px solid #eadbd4;border-radius:8px;padding:11px;min-height:44px}
- .hero{padding:42px 0 34px}.hero h1{font-size:clamp(39px,10vw,55px)}.hero p{font-size:16px}.strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;font-size:13px}.strip span{min-width:0}
- section{padding:42px 0;scroll-margin-top:72px}h2{font-size:33px}.card{padding:17px}.grid,.rules{grid-template-columns:1fr}.sectionhead{margin-bottom:20px}.filter{gap:7px}.filter button{min-height:44px}.line{gap:8px}.line span{min-width:0}.line button{padding:8px;min-height:44px}.procedure{margin:15px 0}.stepheading{margin-top:19px}
- .tablewrap{overflow:visible;background:transparent;border:0;border-radius:0}.tablewrap table,.tablewrap tbody,.tablewrap tr,.tablewrap td{display:block;width:100%;min-width:0}.tablewrap thead{display:none}.tablewrap tr{background:white;border:1px solid var(--line);border-radius:11px;padding:14px;margin-bottom:10px}.tablewrap td{padding:0;border:0;overflow-wrap:anywhere}.tablewrap td+td{margin-top:7px}
- #price-body tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:start}#price-body td:first-child{display:none}#price-body td:nth-child(2){font-weight:650}#price-body td:nth-child(3){margin:0;color:#b4232d;font-weight:800;white-space:nowrap}#price-body td:nth-child(3)::before{content:none}
- #medicine-body td:first-child{font-weight:750;font-size:17px;color:#593532}#medicine-body td:nth-child(2)::before{content:'Препараты';display:block;color:#6d605c;font-size:13px;font-weight:650}#medicine-body td:nth-child(3)::before{content:'Форма';display:block;color:#6d605c;font-size:13px;font-weight:650}
- #scenegrid .code{display:none}#scenegrid .card>button.copy{margin:8px 0}.search{font-size:16px}footer{padding:25px 0}
-}
-@media(max-width:350px){#price-body tr{grid-template-columns:1fr}#price-body td:nth-child(3){margin-top:8px}}
+<!doctype html>
+<html lang="ru">
 
-header{background:#a91f2d;border-bottom-color:#951a27;box-shadow:0 2px 12px #5c101522}
-header .brand{color:#fff}header .brand i{background:#fff;color:#aa202d}header .brand small{color:#f3d9d4!important}header nav a{color:#fff3ef}header nav a:hover,header nav a:focus-visible{color:#fff;text-decoration:underline;text-underline-offset:5px}
-.medicine-note p{margin:0}.medicine-note p+p{margin-top:12px}
-.illustration{pointer-events:none;user-select:none;-webkit-user-select:none;isolation:isolate}
-.art-orbit{position:absolute;border:1px solid #dcbab4;border-radius:50%;width:310px;height:310px}.orbit-b{width:240px;height:240px;border-style:dashed;opacity:.65}.art-card{width:244px;height:266px;padding:20px;background:#fffdfa;border:1px solid #eadbd4;border-radius:22px;box-shadow:0 24px 55px #843e311e;transform:rotate(-5deg);position:relative;z-index:1;display:flex;flex-direction:column;align-items:center}.art-top{width:100%;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.13em;font-weight:800;color:#956c65}.art-symbol{display:grid;place-items:center;margin-top:22px;width:86px;height:86px;border-radius:22px;background:#fbeceb;color:#b4232d;font-size:55px;line-height:1}.art-wave{width:166px;color:#c94c51;margin-top:14px}.art-caption{font-size:10px;font-weight:800;letter-spacing:.15em;color:#a78880;margin-top:auto}.art-chip{position:absolute;z-index:2;background:#fffdfa;border:1px solid #efdfda;border-radius:11px;padding:11px 14px;box-shadow:0 10px 24px #6c2f2c16;color:#774340;font-size:13px;font-weight:700}.chip-one{bottom:42px;left:0}.chip-two{top:48px;right:2px}
-@media(max-width:800px){header .menu-toggle{background:#fff;color:#98212a;border-color:#fff}header nav{background:#a91f2d}header nav a{background:#fff;color:#812029}header nav a:hover,header nav a:focus-visible{color:#812029}}
-.art-stage{width:100%;height:320px;position:relative;display:grid;place-items:center;transform-origin:center;transform:scale(1.1)}@media(min-width:1200px){.art-stage{transform:scale(1.35)}}
-.section-toggle{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;background:white;border:1px solid #d5b9b2;border-radius:9px;color:#98212a;padding:9px 16px;font-weight:700;cursor:pointer;margin:0 0 16px}.section-toggle:hover,.section-toggle:focus-visible{background:#fff0ee}.section-toggle::after{content:'+';font-size:22px;line-height:1}.section-toggle[aria-expanded="true"]::after{content:'−'}.section-content[hidden]{display:none!important}.procedure-group{border-top:1px solid #eadbd4}.procedure-group summary{cursor:pointer;list-style:none;padding:15px 2px;color:#723936;font-weight:750;display:flex;align-items:center;justify-content:space-between;gap:12px}.procedure-group summary::-webkit-details-marker{display:none}.procedure-group summary::after{content:'+';font-size:22px;color:#a91f2d}.procedure-group[open] summary::after{content:'−'}.procedure-group .line:last-child{margin-bottom:10px}.section-content>.search{margin:0 0 16px;max-width:100%}.section-content>.filter{margin-top:0}
+<head>
+    <meta charset="utf-8">
+    <link rel="shortcut icon" href="Снимок экрана 2026-12-21 163654.png" type="image/x-icon">
+    <script>try { if (localStorage.getItem("pulse-theme") === "dark") document.documentElement.dataset.theme = "dark" } catch (e) { }</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Пульс — справочник врача RMRP</title>
+    <style>
+        :root {
+            --ink: #302a29;
+            --muted: #6d605c;
+            --green: #b4232d;
+            --line: #e9dfd9;
+            --cream: #faf7f2
+        }
 
-.collapsible-heading{position:relative;cursor:pointer;border-radius:14px;padding:20px 58px 20px 18px;margin:-20px -18px 25px;transition:background .18s ease, box-shadow .18s ease}
-@media(hover:hover) and (pointer:fine){.collapsible-heading:hover{background:#f8eae6;box-shadow:inset 0 0 0 1px #eed5ce}}
-.keyboard-nav .collapsible-heading:has(.section-heading-toggle:focus-visible){outline:2px solid #a91f2d;outline-offset:3px;background:#f8eae6}
-.section-heading-toggle{border:0;background:transparent;color:inherit;text-align:left;font:inherit;letter-spacing:inherit;padding:0;cursor:pointer}
-.section-heading-toggle::after{content:'';position:absolute;inset:0}.section-heading-toggle:focus{outline:none}
-.section-indicator{position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:26px;line-height:1;font-family:system-ui;color:#a91f2d;pointer-events:none}
-@media(max-width:800px){.collapsible-heading{padding:16px 46px 16px 12px;margin:-16px -12px 20px}.section-indicator{right:12px}}
+        * {
+            box-sizing: border-box
+        }
 
-section{padding:32px 0}.collapsible-heading{margin-bottom:14px}.sectionhead{margin-bottom:16px}.section-heading-toggle{max-width:100%;overflow-wrap:anywhere;line-height:1.12}.collapsible-heading>div{min-width:0}.collapsible-heading .sub{min-width:0}
-@media(max-width:800px){section{padding:24px 0}.collapsible-heading{margin-bottom:12px}.sectionhead{margin-bottom:14px}#procedures h2{font-size:clamp(25px,7vw,33px)}}
+        html {
+            scroll-behavior: smooth
+        }
 
-.examples-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.example-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px}.example-card summary{cursor:pointer;list-style:none;padding:17px 32px 17px 0;position:relative;font-size:17px;font-weight:750;color:#82232b}.example-card summary::-webkit-details-marker{display:none}.example-card summary::after{content:'+';position:absolute;right:2px;font-size:23px}.example-card[open] summary::after{content:'−'}.example-card blockquote{margin:0 0 20px;padding:3px 0 3px 17px;border-left:3px solid #d88a85;color:#493b39}.example-card blockquote p{margin:9px 0}.example-card blockquote b{color:#8e2630}.example-note{color:#6d605c;font-size:14px}@media(max-width:800px){.examples-grid{grid-template-columns:1fr}.example-card{padding:0 16px}.example-card summary{min-height:48px}}
+        body {
+            margin: 0;
+            background: #fbf9f5;
+            color: var(--ink);
+            font: 16px/1.6 system-ui, -apple-system, sans-serif
+        }
 
-.price-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.price-tools button,.price-action,.price-import-label{border:1px solid #d5b9b2;border-radius:8px;background:#fff;color:#98212a;padding:8px 11px;font:inherit;font-weight:650;cursor:pointer}.price-help{font-size:14px;color:#6d605c;margin:8px 0}.price-status{min-height:1.5em;color:#98212a;font-size:14px}.price-editor{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}.price-editor input{width:125px;max-width:100%;padding:8px;border:1px solid #bca9a2;border-radius:7px;font:inherit}.price-editor label{font-size:14px}.price-edit-cell{min-width:100px}.price-import-label input{position:absolute;width:1px;height:1px;opacity:0}.price-import-label:focus-within{outline:2px solid #a91f2d;outline-offset:3px}
-@media(max-width:800px){#price-body td.price-edit-cell{grid-column:1 / -1;margin-top:9px}#price-body td.price-edit-cell .price-action{min-height:44px}.price-tools button,.price-import-label{min-height:44px;display:inline-flex;align-items:center}}
+        a {
+            color: inherit
+        }
 
-@media(max-width:800px){.collapsible-heading.is-expanded{background:#f8eae6;box-shadow:inset 0 0 0 1px #eed5ce}.collapsible-heading:not(.is-expanded){background:transparent;box-shadow:none}}
-.example-card .postscript{background:#f2f1ef;border-radius:10px;padding:12px 15px;margin:0 0 18px;color:#686461}.postscript>span{display:block;color:#77716d;font-size:13px;font-weight:700;letter-spacing:.02em}.example-card .postscript blockquote{border-color:#b9b3ad;margin:8px 0 0;padding-left:13px;color:#686461}.example-card .postscript blockquote b{color:#686461}.example-card .postscript blockquote p{margin:5px 0}
-#medicine-dialog summary{cursor:pointer;list-style:none;font-size:19px;font-weight:700;color:#82232b;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}#medicine-dialog summary::-webkit-details-marker{display:none}#medicine-dialog summary::after{content:'+';font-size:24px}#medicine-dialog[open] summary::after{content:'−'}#medicine-dialog summary:focus-visible{outline:2px solid #a91f2d;outline-offset:4px;border-radius:4px}
+        button,
+        input {
+            font: inherit
+        }
 
-.header-actions{display:flex;gap:8px;align-items:center;order:3;flex:none}.theme-toggle,.account-toggle{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:7px 12px;border:1px solid #ffffffaa;border-radius:8px;background:transparent;color:#fff}.theme-toggle:hover,.account-toggle:hover{background:#ffffff20}.account-dialog{border:0;border-radius:16px;padding:0;max-width:min(440px,calc(100vw - 32px));background:#fffdfa;color:#302a29;box-shadow:0 20px 70px #0005}.account-dialog::backdrop{background:#101820aa}.dialog-inner{padding:25px;position:relative}.dialog-inner h2{font-size:30px}.dialog-close{position:absolute;right:17px;top:15px;background:transparent;border:0;color:inherit;font-size:26px}.dialog-ok{background:#a91f2d;color:white;border:0;border-radius:8px;padding:10px 18px;font-weight:700}
-@media(max-width:1250px){.bar{display:flex;flex-wrap:wrap;justify-content:space-between;padding:11px 18px;gap:8px;position:relative}.brand{margin:0}.header-actions{margin-left:auto;order:0}.theme-toggle,.account-toggle{min-height:44px}.menu-toggle{display:flex;align-items:center;gap:10px;order:0;border:1px solid #fff;background:#fff;color:#98212a;border-radius:9px;padding:8px 12px;font-weight:700;min-height:44px}header nav{display:none;position:absolute;top:calc(100% - 1px);left:0;right:0;margin:0;padding:12px 18px 18px;background:#a91f2d;box-shadow:0 10px 24px #71352f20;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;max-height:calc(100vh - 60px);overflow-y:auto}header nav.is-open{display:grid}header nav a{white-space:normal;background:#fff;color:#812029;border:1px solid #eadbd4;border-radius:8px;padding:11px;min-height:44px}header nav a:hover,header nav a:focus-visible{color:#812029}}
-@media(max-width:450px){.bar{padding:9px 12px;gap:6px}.brand{font-size:19px}.brand small{display:none}.theme-toggle,.account-toggle{padding:7px 9px}.theme-toggle span{display:none}.menu-toggle{padding:7px 9px;gap:5px}}
-:root[data-theme="dark"]{color-scheme:dark;--ink:#f0f3f5;--muted:#b3c0c9;--green:#73baff;--line:#45505a;--cream:#252b31}
-[data-theme="dark"] body{background:#20262c;color:var(--ink)}[data-theme="dark"] header{background:#162e48;border-color:#28496a}[data-theme="dark"] header .brand i{background:#e2f1ff;color:#18527e}[data-theme="dark"] header .brand small{color:#c4def5!important}[data-theme="dark"] .hero{background:#29323a}[data-theme="dark"] .hero p,[data-theme="dark"] .card p,[data-theme="dark"] .rules ul,[data-theme="dark"] .price-help,[data-theme="dark"] .example-note{color:#bac7cf}[data-theme="dark"] .eyebrow{color:#85c1fa}[data-theme="dark"] .card,[data-theme="dark"] .example-card,[data-theme="dark"] .tablewrap,[data-theme="dark"] .search,[data-theme="dark"] .copy,[data-theme="dark"] .filter button,[data-theme="dark"] .price-action,[data-theme="dark"] .price-tools button,[data-theme="dark"] .price-import-label{background:#303943;color:#e3edf4;border-color:#4b5c69}[data-theme="dark"] .filter button.active,[data-theme="dark"] .btn.primary,[data-theme="dark"] .dialog-ok{background:#286caa;color:white;border-color:#286caa}[data-theme="dark"] .tag{background:#1b405b;color:#a6d7ff}[data-theme="dark"] .code{background:#242f38;color:#cbe9ff;border-color:#4c9bd7}[data-theme="dark"] .note{background:#253d50;color:#d7eaff}[data-theme="dark"] .medicine-note p{color:#d7eaff}[data-theme="dark"] th{background:#293d4d;color:#d3eaff}[data-theme="dark"] td,[data-theme="dark"] .line{border-color:#45505a}[data-theme="dark"] .example-card summary,[data-theme="dark"] .example-card blockquote b,[data-theme="dark"] .procedure-group summary,[data-theme="dark"] .source a,[data-theme="dark"] .section-indicator,[data-theme="dark"] #medicine-dialog summary{color:#9ed1ff}[data-theme="dark"] .example-card blockquote{color:#dce7ed;border-color:#4f9bd1}[data-theme="dark"] .example-card .postscript{background:#263039;color:#bdcbd3}[data-theme="dark"] .example-card .postscript blockquote,[data-theme="dark"] .example-card .postscript blockquote b,[data-theme="dark"] .postscript>span{color:#bdcbd3}[data-theme="dark"] .art-card,[data-theme="dark"] .art-chip{background:#34414b;border-color:#546773;color:#d9ebf7}[data-theme="dark"] .art-top,[data-theme="dark"] .art-caption{color:#c2d7e4}[data-theme="dark"] .art-symbol{background:#284e6a;color:#a0d4ff}[data-theme="dark"] .art-wave{color:#8ac8f3}[data-theme="dark"] .art-orbit{border-color:#5e849c}[data-theme="dark"] footer{background:#172d40;color:#bbd3e4}[data-theme="dark"] .account-dialog{background:#303943;color:#edf4f7}[data-theme="dark"] .price-status{color:#9ed1ff}[data-theme="dark"] .price-editor input{background:#202930;color:#fff;border-color:#7090a4}
-@media(hover:hover) and (pointer:fine){[data-theme="dark"] .collapsible-heading:hover{background:#344a5b;box-shadow:inset 0 0 0 1px #56758a}[data-theme="dark"] .copy:hover{background:#3a5368}}
-[data-theme="dark"].keyboard-nav .collapsible-heading:has(.section-heading-toggle:focus-visible){background:#344a5b;outline-color:#a6d7ff}[data-theme="dark"] .procedure-group{border-color:#465767}[data-theme="dark"] .procedure-group summary::after{color:#9ed1ff}
-@media(max-width:1250px){[data-theme="dark"] header nav{background:#162e48}[data-theme="dark"] header nav a{background:#2b3d4c;color:#e3f2ff;border-color:#476174}[data-theme="dark"] header .menu-toggle{background:#e0f0ff;color:#183d5a;border-color:#e0f0ff}}
-@media(max-width:800px){[data-theme="dark"] .tablewrap{background:transparent}[data-theme="dark"] .tablewrap tr{background:#303943;border-color:#4b5c69}[data-theme="dark"] #price-body td:nth-child(3),[data-theme="dark"] #medicine-body td:first-child{color:#c9e6ff}[data-theme="dark"] #medicine-body td:nth-child(2)::before,[data-theme="dark"] #medicine-body td:nth-child(3)::before{color:#bccbd5}[data-theme="dark"] .collapsible-heading.is-expanded{background:#344a5b;box-shadow:inset 0 0 0 1px #56758a}[data-theme="dark"] .collapsible-heading:not(.is-expanded){background:transparent;box-shadow:none}}
+        button {
+            cursor: pointer
+        }
 
-.inspection-grid{margin-top:16px}.inspection-grid ul,.inspection-grid ol,.inspection-rp ul{padding-left:21px;margin:12px 0 0}.inspection-grid li,.inspection-rp li{margin:8px 0}.inspection-channel,.inspection-date{font-size:14px;color:#6d605c}.inspection-date{margin:16px 0 0}[data-theme="dark"] .inspection-channel,[data-theme="dark"] .inspection-date{color:#bac7cf}
+        header {
+            background: #f3ede5;
+            border-bottom: 1px solid var(--line);
+            position: sticky;
+            top: 0;
+            z-index: 5
+        }
 
-.examples-grid{align-items:start}.examples-grid>.example-card[open]{grid-column:1 / -1}
-@media(min-width:1251px){.bar{max-width:1400px;gap:12px}.bar nav{gap:14px;min-width:0}.bar nav a{white-space:nowrap}.theme-toggle{width:88px;flex:none}}
-@media(max-width:1250px){.theme-toggle{width:80px;flex:none}}
-@media(max-width:450px){.theme-toggle{width:44px}}
+        .bar {
+            max-width: 1260px;
+            margin: auto;
+            padding: 13px 30px;
+            display: flex;
+            align-items: center;
+            gap: 24px
+        }
 
-.examples-grid{display:block}.example-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:14px;align-items:start}.example-item{width:100%;min-height:64px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;color:#82232b;font-size:17px;font-weight:750;cursor:pointer}.example-item span{font-size:23px;line-height:1}.example-item:hover{background:#fff5f2}.example-item:focus-visible{outline:2px solid #a91f2d;outline-offset:3px}.example-panel{grid-column:1 / -1;padding:20px}.example-panel[hidden]{display:none!important}.example-pair .slot-1{grid-column:1;grid-row:1}.example-pair .slot-2{grid-column:2;grid-row:1}.example-pair .panel-1{grid-row:2}.example-pair .panel-2{grid-row:3}
-[data-theme="dark"] .example-item{background:#303943;border-color:#4b5c69;color:#9ed1ff}[data-theme="dark"] .example-item:hover{background:#3a5368}
-@media(max-width:800px){.example-pair{grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:10px}.example-pair .slot-1{grid-column:1;grid-row:1}.example-pair .panel-1{grid-column:1;grid-row:2}.example-pair .slot-2{grid-column:1;grid-row:3}.example-pair .panel-2{grid-column:1;grid-row:4}.example-panel{padding:16px}.example-item{min-height:54px}}
-@media(min-width:801px){.example-pair .panel-1[hidden] ~ .panel-2{grid-row:2}}
-#examples > .sectionhead > div, #inspections > .sectionhead > div, #medicines > .sectionhead > div { flex: 1; min-width: 0; }
-#examples > .sectionhead .sub, #inspections > .sectionhead .sub, #medicines > .sectionhead .sub { max-width: none; }
+        .brand {
+            font-weight: 850;
+            font-size: 21px;
+            text-decoration: none;
+            letter-spacing: -.7px
+        }
 
-/* Крупный, адаптивный текст в полных сценах. */
-#examples .example-panel blockquote { font-size: clamp(1.125rem, 1rem + 0.85vw, 1.75rem); line-height: 1.55; overflow-wrap: anywhere; }
-</style></head><body><header><div class="bar"><a class="brand" href="#top"><i>✚</i> пульс <small style="font-size:12px;color:#856e66">/ RMRP</small></a><div class="header-actions"><button class="theme-toggle" type="button" aria-pressed="false" aria-label="Включить ночную тему">☾ <span>Ночь</span></button><button class="account-toggle" type="button" aria-haspopup="dialog">Вход</button></div><button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Разделы <span aria-hidden="true">☰</span></button><nav id="main-nav" aria-label="Разделы"><a href="#commands">Команды</a><a href="#scenes">Отыгровки</a><a href="#procedures">Приём по шагам</a><a href="#medicines">Препараты</a><a href="#prices">Прайс</a><a href="#inspections">Проверки</a><a href="#examples">Примеры</a><a href="#rules">Памятка</a><a href="#sources">Источники</a></nav></div></header><main id="top"><div class="hero"><div class="shell herogrid"><div><div class="eyebrow">Полевой справочник · Таганский</div><h1>Врач, которому <em>верят.</em></h1><p>Короткие отыгровки, спокойный тон и внимание к пациенту. Всё, что нужно для уверенного приёма в ЦГБ.</p><div class="actions"><a class="btn primary" href="#scenes">Открыть шаблоны</a><a class="btn" href="#commands">Разобрать команды</a></div></div><div class="illustration" aria-hidden="true"><div class="art-stage"><div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div><div class="art-card"><div class="art-top"><span>ЦГБ №3</span><span>RMRP</span></div><div class="art-symbol">✚</div><div class="art-wave"><svg viewBox="0 0 240 50" fill="none"><path d="M0 27h65l10-15 12 30 14-37 12 22h127" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="art-caption">СПРАВОЧНИК ВРАЧА</div></div><div class="art-chip chip-one">✦ &nbsp; Забота в деталях</div><div class="art-chip chip-two">● &nbsp; На приёме</div></div></div></div></div><div class="shell">
-<section id="commands"><div class="sectionhead"><div><h2>Основы отыгровки</h2></div><p class="sub">Здесь указаны основные команды для взаимодействия в чате.</p></div><div class="grid"><article class="card"><span class="tag">Действие персонажа</span><h3>/me</h3><p>Опишите то, что делает ваш персонаж. Не решайте за пациента, чем закончилось действие.</p><div class="code">/me достал бланк и подготовил его к заполнению</div><button class="copy">Скопировать</button></article><article class="card"><span class="tag">Обстановка и вопрос</span><h3>/do</h3><p>Опишите наблюдаемый факт или спросите о результате действия.</p><div class="line"><span>/do Бланк медицинской карты лежит на столе.</span><button class="copy">Копировать</button></div><div class="line"><span>/do Удалось осмотреть пациента?</span><button class="copy">Копировать</button></div></article><article class="card"><span class="tag">Неопределённый исход</span><h3>/try</h3><p>Для действия с возможностью неудачи, если команда доступна и подходит ситуации. Учитывайте результат.</p><div class="code">/try попытался найти нужный бланк на столе</div><button class="copy">Скопировать</button></article></div><div class="note"><strong>Обратите внимание.</strong> Системная анимация или действие может уже отображать нужную отыгровку. Проверяйте действующие правила и не дублируйте её без необходимости. Не приписывайте пациенту реакции через /me или /do.</div></section>
-<section id="scenes"><div class="sectionhead"><div><div class="eyebrow">На каждый день</div><h2>ОБЩИЕ РЕПЛИКИ</h2><p class="sub">Скопируйте отдельную реплику или целую сцену. Адаптируйте под действия пациента и игровые механики.</p></div><input class="search" type="search" placeholder="Поиск по ситуациям" aria-label="Поиск шаблонов"></div><div class="filter" aria-label="Категории"><button class="active" data-filter="all">Все ситуации</button><button data-filter="приём">Приём</button><button data-filter="документы">Документы</button><button data-filter="помощь">Помощь</button><button data-filter="общение">Общение</button></div><div class="grid" id="scenegrid"></div><p id="empty">Ничего не найдено. Попробуйте другое слово или выберите «Все ситуации».</p></section>
-<section id="procedures"><div class="sectionhead"><div><div class="eyebrow">Подробные сценарии</div><h2>Работа с мед. книжками и справка от нарколога</h2><p class="sub">Каждая реплика копируется отдельно. Задавайте вопросы последовательно и дождитесь ответа пациента.</p></div></div><div id="procedure-content"></div></section>
-<section id="medicines"><div class="sectionhead"><div><div class="eyebrow">Игровая памятка</div><h2>Выдача препаратов.</h2><p class="sub">Справочная таблица по предоставленному изображению.<br>Используйте её только для отыгровки в RMRP.</p></div></div><div class="note medicine-note"><p><strong>Гражданские.</strong> Всегда спросите о противопоказаниях. Если их нет — глицин. Если есть — уточните их и выдайте специализированное лекарство.</p><p><strong>Сотрудники силовых структур.</strong> Противопоказания не спрашиваем.</p></div><details id="medicine-dialog"></details><input id="medicine-search" class="search" type="search" placeholder="Поиск по жалобе или препарату" aria-label="Поиск препаратов"><div class="tablewrap"><table><thead><tr><th>Вид боли</th><th>Препарат</th><th>Вид препарата</th></tr></thead><tbody id="medicine-body"></tbody></table></div></section>
-<section id="prices"><div class="sectionhead"><div><div class="eyebrow">ЦГБ №3 · Таганский</div><h2>Прайс больницы.</h2><p class="sub">По предоставленному прейскуранту к приказу от 04.12.2026. Цены игровые, актуальность уточняйте у руководства.</p></div><input id="price-search" class="search" type="search" placeholder="Поиск услуги" aria-label="Поиск услуги"></div><div class="tablewrap"><table><thead><tr><th>№</th><th>Услуга</th><th>Стоимость</th><th>Редактирование</th></tr></thead><tbody id="price-body"></tbody></table></div></section>
-<section id="inspections"><div class="sectionhead"><div><div class="eyebrow">ОМК · памятка от 09.12.2026</div><h2>Проверки госучреждений</h2><p class="sub">Порядок выездной проверки государственных учреждений в рамках RP на Таганском.</p></div></div><div class="inspection-intro note"><strong>Перед началом.</strong> Ознакомьтесь с действующими законами Таганского, уставом вашей организации и правилами проекта. Проверка проводится в рамках ролевого процесса.</div><div class="grid inspection-grid">
-<article class="card"><span class="tag">Подготовка</span><h3>Перед проверкой</h3><ul><li>Уточните цель, основание и объём проверки.</li><li>Согласуйте проверку с <strong>заведующим ОМК</strong> или <strong>заместителем заведующего ОМК</strong>.</li><li>Проверьте, разрешено ли проводить проверку в выбранное время и требуется ли заранее уведомить учреждение.</li></ul></article>
-<article class="card"><span class="tag">На месте</span><h3>Во время проверки</h3><ol><li>Представьтесь, назовите должность и организацию.</li><li>Спокойно сообщите цель и основание проверки.</li><li>Проверьте сроки и актуальность медицинских книжек и справок от нарколога.</li><li>Дайте сотрудникам возможность пояснить ситуацию и устранить нарушения.</li><li>Не мешайте работе учреждения и не применяйте полномочия, которых у вас нет.</li></ol></article>
-<article class="card"><span class="tag">Завершение</span><h3>После проверки</h3><ul><li>Подведите итоги и сообщите их ответственному лицу учреждения.</li><li>Укажите срок исправления замечаний.</li><li>Составьте отчёт и подайте его в канал отчётов по проверкам госструктур.</li><li>При повторной проверке отметьте, устранены ли замечания.</li></ul><p class="inspection-channel">В предоставленной памятке название канала отображается сокращённо: «🩺 отчёт-по-проверкам-гос-стру…». Уточните полное название в спецсвязи.</p></article></div><p class="inspection-date">Подробный пример от согласования до отчёта доступен в разделе «Примеры».</p>
-<div class="note inspection-rp"><strong>Важно для RP</strong><ul><li>Не используйте OOC-информацию.</li><li>Соблюдайте правила сервера, уважайте участников и избегайте провокаций.</li><li>Не объявляйте учреждение виновным до завершения проверки.</li></ul></div><p class="inspection-date">Основано на памятке, предоставленной пользователем как актуальной на 09.12.2026. Сроки и полномочия сверяйте с действующими документами организации.</p></section>
-<section id="examples"><div class="sectionhead"><div><div class="eyebrow">Примеры общения</div><h2>Полные сцены отыгровки</h2><p class="sub">Примеры диалогов двух участников. Реакции и итог показаны для примера. В игре дождитесь ответа собеседника и используйте доступные механики.</p></div></div><div class="examples-grid"><div class="example-pair"><button type="button" class="example-item slot-1" aria-expanded="false" aria-controls="example-panel-1">Выдача таблеток гражданскому<span aria-hidden="true">+</span></button><button type="button" class="example-item slot-2" aria-expanded="false" aria-controls="example-panel-2">Оказание ПМП<span aria-hidden="true">+</span></button><div id="example-panel-1" class="example-card example-panel panel-1" hidden><blockquote>
-<p><b>Врач:</b> Здравствуйте! Что вас беспокоит?</p><p><b>Пациент:</b> Здравствуйте. Мне бы таблетку, пожалуйста.</p><p><b>Врач:</b> Есть ли у вас противопоказания к препаратам?</p><p><b>Пациент:</b> Нет, противопоказаний нет.</p><p><b>Врач:</b> Хорошо, я выдам вам глицин.</p><p><b>Врач /me:</b> подготовил препарат и передал его пациенту</p><p><b>Пациент /me:</b> принял таблетку из рук врача</p><p><b>Пациент:</b> Спасибо за помощь!</p><p><b>Врач:</b> Пожалуйста. Хорошего дня!</p>
-</blockquote><aside class="postscript"><span>nonRP чат</span><blockquote><p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p><p><b>Врач:</b> Спасибо за совместную игру!</p></blockquote></aside></div><div id="example-panel-2" class="example-card example-panel panel-2" hidden><blockquote>
-<p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Вы меня слышите? Что случилось?</p>
-<p><b>Пострадавший:</b> Да... Меня сбила машина, нужна помощь.</p>
-<p><b>Врач:</b> Я рядом. Сейчас осмотрю вас и окажу первую помощь.</p>
-<p><b>Врач /me:</b> подошёл к пострадавшему и оценил обстановку</p>
-<p><b>Врач /do:</b> Рядом безопасно оказывать помощь?</p>
-<p><b>Пострадавший /do:</b> Да, движение остановлено, рядом безопасно.</p>
-<p><b>Врач /me:</b> открыл медицинскую сумку и подготовил оборудование для ПМП</p>
-<p><b>Врач:</b> Пожалуйста, оставайтесь со мной. Сейчас помогу.</p>
-<p><b>Врач /me:</b> достал дефибриллятор и приступил к оказанию первой помощи</p>
-<p><b>Врач /do:</b> Удалось оказать первую помощь?</p>
-<p><b>Пострадавший /do:</b> Да, помощь оказана.</p>
-<p><b>Пострадавший:</b> Мне уже лучше, спасибо.</p>
-<p><b>Врач:</b> Рад, что вам стало лучше. При необходимости обратитесь в больницу для осмотра.</p>
+        .brand i {
+            font-style: normal;
+            background: var(--green);
+            color: white;
+            padding: 2px 9px;
+            border-radius: 8px;
+            margin-right: 8px
+        }
 
-</blockquote><aside class="postscript"><span>nonRP чат</span><blockquote><p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p><p><b>Врач:</b> Спасибо за совместную игру!</p></blockquote></aside><p class="example-note">Выполните ПМП через доступную игровую механику; исход согласуйте с участником.</p></div></div><div class="example-pair"><button type="button" class="example-item slot-1" aria-expanded="false" aria-controls="example-panel-3">Оформление медицинской книжки<span aria-hidden="true">+</span></button><button type="button" class="example-item slot-2" aria-expanded="false" aria-controls="example-panel-4">Справка от врача-нарколога<span aria-hidden="true">+</span></button><div id="example-panel-3" class="example-card example-panel panel-1" hidden><blockquote>
-<p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Вы пришли оформить медицинскую книжку?</p><p><b>Пациент:</b> Да, здравствуйте. Мне нужна новая медкнижка.</p><p><b>Врач:</b> Предъявите, пожалуйста, документ и присаживайтесь.</p><p><b>Пациент /me:</b> достал документ и передал его врачу</p><p><b>Врач /me:</b> проверил документ и подготовил бланк</p>
-<p><b>Врач:</b> Есть ли у вас сейчас жалобы на здоровье?</p><p><b>Пациент:</b> Нет, жалоб нет.</p><p><b>Врач:</b> Состоите на учёте у врача? Есть хронические заболевания?</p><p><b>Пациент:</b> Нет, не состою, заболеваний нет.</p><p><b>Врач:</b> Принимаете ли вы сейчас лекарства?</p><p><b>Пациент:</b> Нет.</p><p><b>Врач:</b> Были ли за последний год операции или травмы?</p><p><b>Пациент:</b> Нет, не было.</p><p><b>Врач:</b> Есть аллергия на лекарства или продукты?</p><p><b>Пациент:</b> Нет.</p><p><b>Врач:</b> Проходили флюорографию за последний год?</p><p><b>Пациент:</b> Да, проходил.</p><p><b>Врач:</b> Курите или употребляете алкоголь?</p><p><b>Пациент:</b> Не курю, алкоголь не употребляю.</p><p><b>Врач:</b> Был ли у вас контакт с инфекционными больными за последние недели?</p><p><b>Пациент:</b> Нет, не было.</p><p><b>Врач:</b> Спасибо. Сейчас проведём осмотр.</p><p><b>Врач /me:</b> подготовил инструменты и приступил к осмотру пациента</p><p><b>Врач /do:</b> Удалось провести осмотр?</p><p><b>Пациент /do:</b> Да, осмотр проведён.</p><p><b>Врач:</b> Благодарю. Первичное оформление по прейскуранту бесплатно, сейчас оформлю книжку.</p><p><b>Врач /me:</b> заполнил медицинскую книжку и передал её пациенту</p><p><b>Пациент /me:</b> взял медицинскую книжку</p><p><b>Пациент:</b> Спасибо, до свидания!</p><p><b>Врач:</b> Всего доброго!</p>
-</blockquote><aside class="postscript"><span>nonRP чат</span><blockquote><p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p><p><b>Врач:</b> Спасибо за совместную игру!</p></blockquote></aside></div><div id="example-panel-4" class="example-card example-panel panel-2" hidden><blockquote>
-<p><b>Врач:</b> Здравствуйте! Вам нужна справка от врача-нарколога?</p><p><b>Пациент:</b> Да, нужна справка для работы.</p><p><b>Врач:</b> Предъявите документ, пожалуйста. Сначала задам вопросы, затем потребуется сдать анализы.</p><p><b>Пациент /me:</b> предъявил документ врачу</p><p><b>Врач:</b> Употребляли ли вы когда-либо наркотические вещества?</p><p><b>Пациент:</b> Нет.</p><p><b>Врач:</b> Есть ли у вас зависимость от алкоголя?</p><p><b>Пациент:</b> Нет.</p><p><b>Врач:</b> Состоите ли вы на учёте у нарколога?</p><p><b>Пациент:</b> Нет.</p><p><b>Врач:</b> Проходили ли вы лечение от зависимостей?</p><p><b>Пациент:</b> Нет.</p><p><b>Врач:</b> Курите ли вы?</p><p><b>Пациент:</b> Нет.</p><p><b>Врач:</b> Принимаете ли психотропные препараты без назначения врача?</p><p><b>Пациент:</b> Нет.</p><p><b>Врач:</b> Бывали ли в вашей семье случаи зависимостей?</p><p><b>Пациент:</b> Нет, насколько мне известно.</p><p><b>Врач:</b> Спасибо. Пройдите, пожалуйста, к колбочкам в терапевтическом кабинете и сдайте анализы.</p><p><b>Пациент:</b> Хорошо, сейчас сдам.</p><p><b>Пациент /do:</b> Анализ сдан через колбочки.</p><p><b>Пациент:</b> Готово, анализ сдал.</p><p><b>Врач /me:</b> подготовил бланк справки</p><p><b>Врач /do:</b> Результат анализа доступен для проверки?</p><p><b>Пациент /do:</b> Да, результат доступен.</p><p><b>Врач /me:</b> проверил результат анализа</p><p><b>Врач:</b> Спасибо. Оформляю справку.</p><p><b>Врач /me:</b> заполнил справку и передал её пациенту</p><p><b>Пациент /me:</b> взял справку и убрал в папку</p><p><b>Пациент:</b> Спасибо!</p><p><b>Врач:</b> Пожалуйста, хорошего дня!</p>
-</blockquote><aside class="postscript"><span>nonRP чат</span><blockquote><p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p><p><b>Врач:</b> Спасибо за совместную игру!</p></blockquote></aside></div></div><div class="example-pair"><button type="button" class="example-item slot-1" aria-expanded="false" aria-controls="example-panel-5">Выезд в другую организацию · медкнижка<span aria-hidden="true">+</span></button><button type="button" class="example-item slot-2" aria-expanded="false" aria-controls="example-panel-6">Полная выездная проверка госучреждения<span aria-hidden="true">+</span></button><div id="example-panel-5" class="example-card example-panel panel-1" hidden><blockquote>
-<p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Прибыл для медицинской проверки сотрудников. Вам требуется медкнижка?</p><p><b>Сотрудник:</b> Здравствуйте. Да, мне нужно оформить новую.</p><p><b>Врач:</b> Пожалуйста, предъявите документ. Я задам вопросы и проведу осмотр.</p><p><b>Сотрудник /me:</b> предъявил документ врачу</p><p><b>Врач /me:</b> проверил документ и приготовил бланк</p><p><b>Врач:</b> Есть жалобы на здоровье? Состоите на учёте у врача или имеете хронические заболевания?</p><p><b>Сотрудник:</b> Нет, жалоб и хронических заболеваний нет, на учёте не состою.</p><p><b>Врач:</b> Принимаете лекарства? Были операции или травмы за последний год?</p><p><b>Сотрудник:</b> Лекарства не принимаю, операций и травм не было.</p><p><b>Врач:</b> Есть аллергия на лекарства или продукты? Проходили флюорографию за последний год?</p><p><b>Сотрудник:</b> Аллергии нет, флюорографию проходил.</p><p><b>Врач:</b> Курите или употребляете алкоголь? Контактировали с инфекционными больными за последние недели?</p><p><b>Сотрудник:</b> Не курю и не употребляю. Контактов не было.</p><p><b>Врач:</b> Спасибо. Проведём осмотр.</p><p><b>Врач /me:</b> подготовил оборудование и приступил к осмотру сотрудника</p><p><b>Врач /do:</b> Удалось провести осмотр?</p><p><b>Сотрудник /do:</b> Да, осмотр проведён.</p><p><b>Врач:</b> Первичное оформление по прейскуранту бесплатно. Сейчас оформлю документ.</p><p><b>Врач /me:</b> заполнил медицинскую книжку и передал её сотруднику</p><p><b>Сотрудник /me:</b> принял медицинскую книжку</p><p><b>Сотрудник:</b> Благодарю!</p><p><b>Врач:</b> Пожалуйста. Удачной службы!</p>
-</blockquote><aside class="postscript"><span>nonRP чат</span><blockquote><p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p><p><b>Врач:</b> Спасибо за совместную игру!</p></blockquote></aside><p class="example-note">Возможность оформления при выезде и порядок проверки уточняйте по действующим правилам ЦГБ и механикам сервера.</p></div><div id="example-panel-6" class="example-card example-panel panel-2" hidden><blockquote>
-<p><b>Подготовка:</b> Врач уточняет цель, основание и объём проверки, сверяет разрешённое время и необходимость уведомления учреждения по действующим правилам.</p>
-<p><b>Врач в спецсвязи:</b> Здравствуйте! Прошу согласовать выездную проверку актуальности медкнижек и справок нарколога сотрудников <i>[название учреждения]</i>. Основание — <i>[основание]</i>, планируемое время — <i>[время]</i>.</p>
-<p><b>Заведующий ОМК:</b> Здравствуйте. Проверку согласовываю. Уточните у учреждения удобное время и порядок уведомления.</p>
-<p><b>Врач:</b> Принял, спасибо. Проверю время и уведомлю учреждение, если это требуется.</p>
-<p><b>Врач /me:</b> уточнил порядок уведомления и подготовил документы для выездной проверки</p>
-<p><b>Уведомление, если требуется:</b> Здравствуйте! Планируется проверка медицинских документов сотрудников <i>[название учреждения]</i> в <i>[согласованное время]</i>. Прошу сообщить, к кому обратиться по прибытии.</p>
-<p><b>Представитель учреждения:</b> Здравствуйте. Подходите в согласованное время, я встречу вас и помогу организовать проверку.</p>
-<p><b>По прибытии. Врач:</b> Здравствуйте! Я <i>[имя, должность]</i>, сотрудник ЦГБ №3, ОМК. Прибыл для согласованной проверки медицинских документов.</p>
-<p><b>Представитель учреждения:</b> Здравствуйте! Я ответственный за взаимодействие с проверяющими. Какова цель проверки?</p>
-<p><b>Врач:</b> Цель — проверить актуальность медицинских книжек и справок от нарколога сотрудников. Основание — <i>[согласованное основание]</i>. Постараюсь не мешать работе учреждения.</p>
-<p><b>Представитель учреждения:</b> Понял. Организую предъявление документов, чтобы сотрудники могли продолжать работу.</p>
-<p><b>Врач:</b> Благодарю. Пожалуйста, предъявите медицинскую книжку и справку от нарколога для проверки сроков.</p>
-<p><b>Сотрудник учреждения:</b> Здравствуйте! Вот мои документы.</p>
-<p><b>Сотрудник /me:</b> достал медицинскую книжку и справку от нарколога и предъявил их врачу</p>
-<p><b>Врач /me:</b> внимательно проверил данные и сроки действия предъявленных документов</p>
-<p><b>Врач /do:</b> Что удалось установить при проверке документов?</p>
-<p><b>Сотрудник /do:</b> Медицинская книжка действительна. Срок действия справки от нарколога истёк.</p>
-<p><b>Врач:</b> Спасибо. Вижу, срок действия справки истёк. Возможно, есть актуальный документ или пояснение?</p>
-<p><b>Сотрудник:</b> Новую справку ещё не оформил. Смогу пройти проверку в больнице.</p>
-<p><b>Врач:</b> Понял вас. Отмечу это как замечание. Срок исправления — <i>[согласованный срок]</i>. Пожалуйста, оформите документ в установленном порядке.</p>
-<p><b>Сотрудник:</b> Хорошо, постараюсь оформить к указанному сроку. Спасибо, что объяснили.</p>
-<p><b>Врач /me:</b> зафиксировал результаты проверки документов, не прерывая работу учреждения</p>
-<p><b>Врач представителю учреждения:</b> Проверка завершена. Выявлено замечание — у одного сотрудника истёк срок справки от нарколога. Медкнижка этого сотрудника действительна. Срок исправления — <i>[согласованный срок]</i>.</p>
-<p><b>Представитель учреждения:</b> Информацию принял. Сообщим сотруднику и проверим оформление документа.</p>
-<p><b>Врач:</b> Благодарю за содействие. По итогам составлю отчёт. При повторной проверке отмечу, устранено ли замечание.</p>
-<p><b>Врач /me:</b> поблагодарил представителя учреждения и подготовил отчёт о проведённой проверке</p>
-<p><b>Пример содержания отчёта:</b> учреждение — <i>[название]</i>; дата и время — <i>[дата, время]</i>; основание и согласование — <i>[данные]</i>; проверены — <i>[фактически проверенные документы]</i>; замечание — истёк срок справки одного сотрудника; пояснение сотрудника — планирует оформить новую; срок исправления — <i>[согласованный срок]</i>; ответственное лицо уведомлено.</p>
-<p><b>Врач /me:</b> составил отчёт и разместил его в предназначенном для проверок канале спецсвязи</p>
-<p><b>При повторной проверке:</b> врач проверяет наличие актуального документа и указывает в новом отчёте, устранено ли замечание.</p>
-</blockquote><aside class="postscript"><span>nonRP чат</span><blockquote><p><b>Представитель:</b> Спасибо за интересную совместную отыгровку!</p><p><b>Врач:</b> И вам спасибо за сотрудничество!</p></blockquote></aside><p class="example-note">Основание, сроки и порядок уведомления приведены как поля для заполнения. Сверяйте их с действующими правилами и полномочиями ОМК.</p></div></div><div class="example-pair"><button type="button" class="example-item slot-1" aria-expanded="false" aria-controls="example-panel-7">Острая боль в области заднего прохода<span aria-hidden="true">+</span></button><button type="button" class="example-item slot-2" aria-expanded="false" aria-controls="example-panel-8">Человек потерял сознание<span aria-hidden="true">+</span></button><div id="example-panel-7" class="example-card example-panel panel-1" hidden><blockquote>
-<p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Чем могу вам помочь?</p>
-<p><b>Пациент:</b> Здравствуйте... Неловко говорить, но у меня сильно болит в области заднего прохода.</p>
-<p><b>Врач:</b> Понимаю. Не переживайте, обсудим всё спокойно и без посторонних. Когда началась боль?</p>
-<p><b>Пациент:</b> Сегодня утром. Сначала терпимо было, а сейчас стало значительно сильнее.</p>
-<p><b>Врач:</b> Раньше такое случалось? Есть другие жалобы?</p>
-<p><b>Пациент:</b> Впервые. Из-за боли даже сидеть неудобно.</p>
-<p><b>Врач:</b> Хорошо. Предлагаю пройти в кабинет, где я проведу осмотр. Вы согласны?</p>
-<p><b>Пациент:</b> Да, согласен.</p>
-<p><b>Врач /me:</b> проводил пациента в кабинет и подготовил место для осмотра</p>
-<p><b>Врач:</b> Перед осмотром расскажу, что делаю. Если почувствуете дискомфорт — сразу скажите.</p>
-<p><b>Врач /me:</b> надел перчатки и подготовил необходимые инструменты</p>
-<p><b>Врач /do:</b> Возможно провести осмотр?</p>
-<p><b>Пациент /do:</b> Пациент согласен, осмотр возможен.</p>
-<p><b>Врач /me:</b> аккуратно провёл осмотр пациента</p>
-<p><b>Врач /do:</b> Что удалось установить в ходе осмотра?</p>
-<p><b>Пациент /do:</b> Признаков тяжёлого повреждения нет. Пациент испытывает выраженный дискомфорт.</p>
-<p><b>Врач:</b> Я вас осмотрел. Сейчас помогу облегчить состояние. Есть ли у вас противопоказания к препаратам?</p>
-<p><b>Пациент:</b> Нет, противопоказаний нет.</p>
-<p><b>Врач:</b> Хорошо. Проведу необходимую помощь и потом ещё раз уточню самочувствие.</p>
-<p><b>Врач /me:</b> подготовил средства и аккуратно оказал пациенту необходимую помощь</p>
-<p><b>Врач /do:</b> Удалось ли облегчить состояние пациента?</p>
-<p><b>Пациент /do:</b> Да, после оказанной помощи боль постепенно уменьшилась.</p>
-<p><b>Врач:</b> Как вы себя чувствуете сейчас?</p>
-<p><b>Пациент:</b> Намного лучше. Боль почти прошла.</p>
-<p><b>Врач:</b> Рад это слышать. Если дискомфорт вернётся, обратитесь на повторный осмотр.</p>
-<p><b>Пациент:</b> Спасибо, доктор! Вы действительно помогли и не заставили меня чувствовать себя неловко.</p>
+        nav {
+            display: flex;
+            gap: 22px;
+            margin-left: auto
+        }
+
+        nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 650;
+            color: #594b47
+        }
+
+        nav a:hover {
+            color: var(--green)
+        }
+
+        .shell {
+            max-width: 1260px;
+            margin: auto;
+            padding: 0 30px
+        }
+
+        .hero {
+            background: #f3ede5;
+            padding: 74px 0 62px;
+            overflow: hidden
+        }
+
+        .herogrid {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            align-items: center;
+            gap: 40px
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: .16em;
+            font-weight: 800;
+            color: #a82b32;
+            text-transform: uppercase
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-weight: 500;
+            line-height: 1.02;
+            font-size: clamp(48px, 6.3vw, 82px);
+            letter-spacing: -.055em;
+            margin: 19px 0
+        }
+
+        .hero h1 em {
+            color: var(--green);
+            font-weight: 400
+        }
+
+        .hero p {
+            max-width: 580px;
+            color: #665550;
+            font-size: 18px
+        }
+
+        .actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 27px
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            border: 1px solid var(--green);
+            border-radius: 8px;
+            padding: 11px 18px;
+            font-weight: 700;
+            color: var(--green);
+            background: transparent
+        }
+
+        .btn.primary {
+            background: var(--green);
+            color: white
+        }
+
+        .illustration {
+            min-height: 320px;
+            position: relative;
+            display: grid;
+            place-items: center
+        }
+
+        .ring {
+            width: 300px;
+            height: 300px;
+            border: 1px solid #d7b4ab;
+            border-radius: 50%;
+            position: absolute
+        }
+
+        .ring:after {
+            content: '';
+            position: absolute;
+            inset: 23px;
+            border: 1px solid #ead4cd;
+            border-radius: 50%
+        }
+
+        .cross {
+            font-size: 160px;
+            font-weight: 300;
+            line-height: 1;
+            color: #bd2931;
+            z-index: 1
+        }
+
+        .float {
+            position: absolute;
+            background: #fff;
+            padding: 13px 17px;
+            border-radius: 12px;
+            box-shadow: 0 10px 32px #6c2f2c20;
+            font-size: 13px;
+            font-weight: 700;
+            z-index: 2
+        }
+
+        .float.one {
+            top: 45px;
+            right: 5px
+        }
+
+        .float.two {
+            bottom: 42px;
+            left: 2px
+        }
+
+        .strip {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            padding: 16px 0;
+            color: #71615b;
+            font-size: 14px
+        }
+
+        .strip strong {
+            color: var(--ink)
+        }
+
+        section {
+            padding: 68px 0;
+            border-top: 1px solid var(--line);
+            scroll-margin-top: 70px
+        }
+
+        .sectionhead {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 20px;
+            margin-bottom: 25px
+        }
+
+        h2 {
+            font-family: Georgia, serif;
+            font-size: clamp(32px, 4vw, 47px);
+            letter-spacing: -.035em;
+            font-weight: 500;
+            line-height: 1.1;
+            margin: 8px 0
+        }
+
+        h3 {
+            margin: 0;
+            font-size: 19px;
+            line-height: 1.25
+        }
+
+        .sub {
+            color: var(--muted);
+            max-width: 560px;
+            margin: 0
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px
+        }
+
+        .card {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 22px
+        }
+
+        .card p {
+            color: #6b5b56;
+            margin: 9px 0
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            color: var(--green);
+            background: #fcebea;
+            padding: 4px 9px;
+            border-radius: 5px;
+            margin-bottom: 15px
+        }
+
+        .code {
+            background: #faf4ef;
+            border-left: 3px solid #cf7777;
+            padding: 12px 14px;
+            border-radius: 4px;
+            color: #6f3030;
+            margin: 13px 0;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            font-size: 14px
+        }
+
+        .copy {
+            border: 1px solid #e3ceca;
+            background: white;
+            border-radius: 7px;
+            padding: 7px 12px;
+            color: #a4242c;
+            font-size: 14px;
+            font-weight: 700
+        }
+
+        .copy:hover {
+            background: #fff0ee
+        }
+
+        .search {
+            max-width: 360px;
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #dbc9c3;
+            background: white;
+            border-radius: 8px;
+            color: var(--ink)
+        }
+
+        .filter {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin: 0 0 20px
+        }
+
+        .filter button {
+            background: white;
+            border: 1px solid #e3d3cc;
+            border-radius: 50px;
+            padding: 7px 14px;
+            color: #634642
+        }
+
+        .filter button.active {
+            background: #98212a;
+            color: #fff;
+            border-color: #98212a
+        }
+
+        .wide {
+            grid-column: span 2
+        }
+
+        .note {
+            background: #fbedea;
+            border-radius: 12px;
+            padding: 18px 22px;
+            color: #6f3432;
+            margin-top: 20px
+        }
+
+        .rules {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px
+        }
+
+        .rules ul {
+            padding-left: 20px;
+            color: #65534e
+        }
+
+        .rules li {
+            margin: 8px 0
+        }
+
+        .source a {
+            color: var(--green);
+            font-weight: 650
+        }
+
+        .source p {
+            font-size: 14px
+        }
+
+        footer {
+            background: #502a29;
+            color: #f0d9d2;
+            padding: 36px 0
+        }
+
+        footer .shell {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap
+        }
+
+        footer strong {
+            color: white
+        }
+
+        #empty {
+            display: none;
+            padding: 24px;
+            color: var(--muted)
+        }
+
+        @media(max-width:800px) {
+            nav {
+                overflow: auto;
+                gap: 16px
+            }
+
+            nav a {
+                white-space: nowrap
+            }
+
+            .bar {
+                padding: 10px 18px;
+                display: block
+            }
+
+            .brand {
+                display: block;
+                margin-bottom: 5px
+            }
+
+            .shell {
+                padding: 0 18px
+            }
+
+            .herogrid {
+                grid-template-columns: 1fr
+            }
+
+            .illustration {
+                display: none
+            }
+
+            .hero {
+                padding: 50px 0
+            }
+
+            .grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .wide {
+                grid-column: auto
+            }
+
+            .sectionhead {
+                display: block
+            }
+
+            .search {
+                margin-top: 16px;
+                max-width: none
+            }
+
+            .rules {
+                grid-template-columns: 1fr
+            }
+        }
+
+        @media(max-width:520px) {
+            .grid {
+                grid-template-columns: 1fr
+            }
+
+            .hero h1 {
+                font-size: 48px
+            }
+
+            section {
+                padding: 48px 0
+            }
+        }
+
+        .procedure {
+            margin: 22px 0
+        }
+
+        .procedure h3 {
+            margin-bottom: 5px
+        }
+
+        .stepheading {
+            margin: 21px 0 8px;
+            color: #7a5a55;
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: .07em
+        }
+
+        .line {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee5e0
+        }
+
+        .line span {
+            flex: 1;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere
+        }
+
+        .line button {
+            flex: none
+        }
+
+        .tablewrap {
+            overflow-x: auto;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: white;
+            margin-top: 18px
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 620px
+        }
+
+        th,
+        td {
+            text-align: left;
+            padding: 12px 15px;
+            border-bottom: 1px solid var(--line);
+            vertical-align: top
+        }
+
+        th {
+            background: #f3ede5;
+            color: #714541
+        }
+
+        tr:last-child td {
+            border-bottom: 0
+        }
+
+        #medicine-search {
+            margin-top: 20px
+        }
+
+        @media(max-width:520px) {
+            .line {
+                align-items: flex-start
+            }
+
+            .line button {
+                padding: 7px;
+                font-size: 13px
+            }
+        }
+
+        .menu-toggle {
+            display: none
+        }
+
+        @media(max-width:800px) {
+            .bar {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                padding: 11px 18px;
+                gap: 0;
+                position: relative
+            }
+
+            .brand {
+                margin: 0
+            }
+
+            .menu-toggle {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                border: 1px solid #d7bdb5;
+                background: #fff;
+                color: #98212a;
+                border-radius: 9px;
+                padding: 8px 12px;
+                font-weight: 700;
+                min-height: 44px
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: calc(100% - 1px);
+                left: 0;
+                right: 0;
+                margin: 0;
+                padding: 12px 18px 18px;
+                background: #f3ede5;
+                box-shadow: 0 10px 24px #71352f20;
+                overflow: visible;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 7px;
+                max-height: calc(100vh - 60px);
+                overflow-y: auto
+            }
+
+            nav.is-open {
+                display: grid
+            }
+
+            nav a {
+                font-size: 15px;
+                white-space: normal;
+                background: #fff;
+                border: 1px solid #eadbd4;
+                border-radius: 8px;
+                padding: 11px;
+                min-height: 44px
+            }
+
+            .hero {
+                padding: 42px 0 34px
+            }
+
+            .hero h1 {
+                font-size: clamp(39px, 10vw, 55px)
+            }
+
+            .hero p {
+                font-size: 16px
+            }
+
+            .strip {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 8px 12px;
+                font-size: 13px
+            }
+
+            .strip span {
+                min-width: 0
+            }
+
+            section {
+                padding: 42px 0;
+                scroll-margin-top: 72px
+            }
+
+            h2 {
+                font-size: 33px
+            }
+
+            .card {
+                padding: 17px
+            }
+
+            .grid,
+            .rules {
+                grid-template-columns: 1fr
+            }
+
+            .sectionhead {
+                margin-bottom: 20px
+            }
+
+            .filter {
+                gap: 7px
+            }
+
+            .filter button {
+                min-height: 44px
+            }
+
+            .line {
+                gap: 8px
+            }
+
+            .line span {
+                min-width: 0
+            }
+
+            .line button {
+                padding: 8px;
+                min-height: 44px
+            }
+
+            .procedure {
+                margin: 15px 0
+            }
+
+            .stepheading {
+                margin-top: 19px
+            }
+
+            .tablewrap {
+                overflow: visible;
+                background: transparent;
+                border: 0;
+                border-radius: 0
+            }
+
+            .tablewrap table,
+            .tablewrap tbody,
+            .tablewrap tr,
+            .tablewrap td {
+                display: block;
+                width: 100%;
+                min-width: 0
+            }
+
+            .tablewrap thead {
+                display: none
+            }
+
+            .tablewrap tr {
+                background: white;
+                border: 1px solid var(--line);
+                border-radius: 11px;
+                padding: 14px;
+                margin-bottom: 10px
+            }
+
+            .tablewrap td {
+                padding: 0;
+                border: 0;
+                overflow-wrap: anywhere
+            }
+
+            .tablewrap td+td {
+                margin-top: 7px
+            }
+
+            #price-body tr {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr) auto;
+                column-gap: 10px;
+                align-items: start
+            }
+
+            #price-body td:first-child {
+                display: none
+            }
+
+            #price-body td:nth-child(2) {
+                font-weight: 650
+            }
+
+            #price-body td:nth-child(3) {
+                margin: 0;
+                color: #b4232d;
+                font-weight: 800;
+                white-space: nowrap
+            }
+
+            #price-body td:nth-child(3)::before {
+                content: none
+            }
+
+            #medicine-body td:first-child {
+                font-weight: 750;
+                font-size: 17px;
+                color: #593532
+            }
+
+            #medicine-body td:nth-child(2)::before {
+                content: 'Препараты';
+                display: block;
+                color: #6d605c;
+                font-size: 13px;
+                font-weight: 650
+            }
+
+            #medicine-body td:nth-child(3)::before {
+                content: 'Форма';
+                display: block;
+                color: #6d605c;
+                font-size: 13px;
+                font-weight: 650
+            }
+
+            #scenegrid .code {
+                display: none
+            }
+
+            #scenegrid .card>button.copy {
+                margin: 8px 0
+            }
+
+            .search {
+                font-size: 16px
+            }
+
+            footer {
+                padding: 25px 0
+            }
+        }
+
+        @media(max-width:350px) {
+            #price-body tr {
+                grid-template-columns: 1fr
+            }
+
+            #price-body td:nth-child(3) {
+                margin-top: 8px
+            }
+        }
+
+        header {
+            background: #a91f2d;
+            border-bottom-color: #951a27;
+            box-shadow: 0 2px 12px #5c101522
+        }
+
+        header .brand {
+            color: #fff
+        }
+
+        header .brand i {
+            background: #fff;
+            color: #aa202d
+        }
+
+        header .brand small {
+            color: #f3d9d4 !important
+        }
+
+        header nav a {
+            color: #fff3ef
+        }
+
+        header nav a:hover,
+        header nav a:focus-visible {
+            color: #fff;
+            text-decoration: underline;
+            text-underline-offset: 5px
+        }
+
+        .medicine-note p {
+            margin: 0
+        }
+
+        .medicine-note p+p {
+            margin-top: 12px
+        }
+
+        .illustration {
+            pointer-events: none;
+            user-select: none;
+            -webkit-user-select: none;
+            isolation: isolate
+        }
+
+        .art-orbit {
+            position: absolute;
+            border: 1px solid #dcbab4;
+            border-radius: 50%;
+            width: 310px;
+            height: 310px
+        }
+
+        .orbit-b {
+            width: 240px;
+            height: 240px;
+            border-style: dashed;
+            opacity: .65
+        }
+
+        .art-card {
+            width: 244px;
+            height: 266px;
+            padding: 20px;
+            background: #fffdfa;
+            border: 1px solid #eadbd4;
+            border-radius: 22px;
+            box-shadow: 0 24px 55px #843e311e;
+            transform: rotate(-5deg);
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center
+        }
+
+        .art-top {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            letter-spacing: .13em;
+            font-weight: 800;
+            color: #956c65
+        }
+
+        .art-symbol {
+            display: grid;
+            place-items: center;
+            margin-top: 22px;
+            width: 86px;
+            height: 86px;
+            border-radius: 22px;
+            background: #fbeceb;
+            color: #b4232d;
+            font-size: 55px;
+            line-height: 1
+        }
+
+        .art-wave {
+            width: 166px;
+            color: #c94c51;
+            margin-top: 14px
+        }
+
+        .art-caption {
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .15em;
+            color: #a78880;
+            margin-top: auto
+        }
+
+        .art-chip {
+            position: absolute;
+            z-index: 2;
+            background: #fffdfa;
+            border: 1px solid #efdfda;
+            border-radius: 11px;
+            padding: 11px 14px;
+            box-shadow: 0 10px 24px #6c2f2c16;
+            color: #774340;
+            font-size: 13px;
+            font-weight: 700
+        }
+
+        .chip-one {
+            bottom: 42px;
+            left: 0
+        }
+
+        .chip-two {
+            top: 48px;
+            right: 2px
+        }
+
+        @media(max-width:800px) {
+            header .menu-toggle {
+                background: #fff;
+                color: #98212a;
+                border-color: #fff
+            }
+
+            header nav {
+                background: #a91f2d
+            }
+
+            header nav a {
+                background: #fff;
+                color: #812029
+            }
+
+            header nav a:hover,
+            header nav a:focus-visible {
+                color: #812029
+            }
+        }
+
+        .art-stage {
+            width: 100%;
+            height: 320px;
+            position: relative;
+            display: grid;
+            place-items: center;
+            transform-origin: center;
+            transform: scale(1.1)
+        }
+
+        @media(min-width:1200px) {
+            .art-stage {
+                transform: scale(1.35)
+            }
+        }
+
+        .section-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            min-height: 44px;
+            background: white;
+            border: 1px solid #d5b9b2;
+            border-radius: 9px;
+            color: #98212a;
+            padding: 9px 16px;
+            font-weight: 700;
+            cursor: pointer;
+            margin: 0 0 16px
+        }
+
+        .section-toggle:hover,
+        .section-toggle:focus-visible {
+            background: #fff0ee
+        }
+
+        .section-toggle::after {
+            content: '+';
+            font-size: 22px;
+            line-height: 1
+        }
+
+        .section-toggle[aria-expanded="true"]::after {
+            content: '−'
+        }
+
+        .section-content[hidden] {
+            display: none !important
+        }
+
+        .procedure-group {
+            border-top: 1px solid #eadbd4
+        }
+
+        .procedure-group summary {
+            cursor: pointer;
+            list-style: none;
+            padding: 15px 2px;
+            color: #723936;
+            font-weight: 750;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px
+        }
+
+        .procedure-group summary::-webkit-details-marker {
+            display: none
+        }
+
+        .procedure-group summary::after {
+            content: '+';
+            font-size: 22px;
+            color: #a91f2d
+        }
+
+        .procedure-group[open] summary::after {
+            content: '−'
+        }
+
+        .procedure-group .line:last-child {
+            margin-bottom: 10px
+        }
+
+        .section-content>.search {
+            margin: 0 0 16px;
+            max-width: 100%
+        }
+
+        .section-content>.filter {
+            margin-top: 0
+        }
+
+        .collapsible-heading {
+            position: relative;
+            cursor: pointer;
+            border-radius: 14px;
+            padding: 20px 58px 20px 18px;
+            margin: -20px -18px 25px;
+            transition: background .18s ease, box-shadow .18s ease
+        }
+
+        @media(hover:hover) and (pointer:fine) {
+            .collapsible-heading:hover {
+                background: #f8eae6;
+                box-shadow: inset 0 0 0 1px #eed5ce
+            }
+        }
+
+        .keyboard-nav .collapsible-heading:has(.section-heading-toggle:focus-visible) {
+            outline: 2px solid #a91f2d;
+            outline-offset: 3px;
+            background: #f8eae6
+        }
+
+        .section-heading-toggle {
+            border: 0;
+            background: transparent;
+            color: inherit;
+            text-align: left;
+            font: inherit;
+            letter-spacing: inherit;
+            padding: 0;
+            cursor: pointer
+        }
+
+        .section-heading-toggle::after {
+            content: '';
+            position: absolute;
+            inset: 0
+        }
+
+        .section-heading-toggle:focus {
+            outline: none
+        }
+
+        .section-indicator {
+            position: absolute;
+            right: 18px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 26px;
+            line-height: 1;
+            font-family: system-ui;
+            color: #a91f2d;
+            pointer-events: none
+        }
+
+        @media(max-width:800px) {
+            .collapsible-heading {
+                padding: 16px 46px 16px 12px;
+                margin: -16px -12px 20px
+            }
+
+            .section-indicator {
+                right: 12px
+            }
+        }
+
+        section {
+            padding: 32px 0
+        }
+
+        .collapsible-heading {
+            margin-bottom: 14px
+        }
+
+        .sectionhead {
+            margin-bottom: 16px
+        }
+
+        .section-heading-toggle {
+            max-width: 100%;
+            overflow-wrap: anywhere;
+            line-height: 1.12
+        }
+
+        .collapsible-heading>div {
+            min-width: 0
+        }
+
+        .collapsible-heading .sub {
+            min-width: 0
+        }
+
+        @media(max-width:800px) {
+            section {
+                padding: 24px 0
+            }
+
+            .collapsible-heading {
+                margin-bottom: 12px
+            }
+
+            .sectionhead {
+                margin-bottom: 14px
+            }
+
+            #procedures h2 {
+                font-size: clamp(25px, 7vw, 33px)
+            }
+        }
+
+        .examples-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px
+        }
+
+        .example-card {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 0 20px
+        }
+
+        .example-card summary {
+            cursor: pointer;
+            list-style: none;
+            padding: 17px 32px 17px 0;
+            position: relative;
+            font-size: 17px;
+            font-weight: 750;
+            color: #82232b
+        }
+
+        .example-card summary::-webkit-details-marker {
+            display: none
+        }
+
+        .example-card summary::after {
+            content: '+';
+            position: absolute;
+            right: 2px;
+            font-size: 23px
+        }
+
+        .example-card[open] summary::after {
+            content: '−'
+        }
+
+        .example-card blockquote {
+            margin: 0 0 20px;
+            padding: 3px 0 3px 17px;
+            border-left: 3px solid #d88a85;
+            color: #493b39
+        }
+
+        .example-card blockquote p {
+            margin: 9px 0
+        }
+
+        .example-card blockquote b {
+            color: #8e2630
+        }
+
+        .example-note {
+            color: #6d605c;
+            font-size: 14px
+        }
+
+        @media(max-width:800px) {
+            .examples-grid {
+                grid-template-columns: 1fr
+            }
+
+            .example-card {
+                padding: 0 16px
+            }
+
+            .example-card summary {
+                min-height: 48px
+            }
+        }
+
+        .price-tools {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 12px 0
+        }
+
+        .price-tools button,
+        .price-action,
+        .price-import-label {
+            border: 1px solid #d5b9b2;
+            border-radius: 8px;
+            background: #fff;
+            color: #98212a;
+            padding: 8px 11px;
+            font: inherit;
+            font-weight: 650;
+            cursor: pointer
+        }
+
+        .price-help {
+            font-size: 14px;
+            color: #6d605c;
+            margin: 8px 0
+        }
+
+        .price-status {
+            min-height: 1.5em;
+            color: #98212a;
+            font-size: 14px
+        }
+
+        .price-editor {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px;
+            margin-top: 8px
+        }
+
+        .price-editor input {
+            width: 125px;
+            max-width: 100%;
+            padding: 8px;
+            border: 1px solid #bca9a2;
+            border-radius: 7px;
+            font: inherit
+        }
+
+        .price-editor label {
+            font-size: 14px
+        }
+
+        .price-edit-cell {
+            min-width: 100px
+        }
+
+        .price-import-label input {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            opacity: 0
+        }
+
+        .price-import-label:focus-within {
+            outline: 2px solid #a91f2d;
+            outline-offset: 3px
+        }
+
+        @media(max-width:800px) {
+            #price-body td.price-edit-cell {
+                grid-column: 1 / -1;
+                margin-top: 9px
+            }
+
+            #price-body td.price-edit-cell .price-action {
+                min-height: 44px
+            }
+
+            .price-tools button,
+            .price-import-label {
+                min-height: 44px;
+                display: inline-flex;
+                align-items: center
+            }
+        }
+
+        @media(max-width:800px) {
+            .collapsible-heading.is-expanded {
+                background: #f8eae6;
+                box-shadow: inset 0 0 0 1px #eed5ce
+            }
+
+            .collapsible-heading:not(.is-expanded) {
+                background: transparent;
+                box-shadow: none
+            }
+        }
+
+        .example-card .postscript {
+            background: #f2f1ef;
+            border-radius: 10px;
+            padding: 12px 15px;
+            margin: 0 0 18px;
+            color: #686461
+        }
+
+        .postscript>span {
+            display: block;
+            color: #77716d;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: .02em
+        }
+
+        .example-card .postscript blockquote {
+            border-color: #b9b3ad;
+            margin: 8px 0 0;
+            padding-left: 13px;
+            color: #686461
+        }
+
+        .example-card .postscript blockquote b {
+            color: #686461
+        }
+
+        .example-card .postscript blockquote p {
+            margin: 5px 0
+        }
+
+        #medicine-dialog summary {
+            cursor: pointer;
+            list-style: none;
+            font-size: 19px;
+            font-weight: 700;
+            color: #82232b;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            min-height: 44px
+        }
+
+        #medicine-dialog summary::-webkit-details-marker {
+            display: none
+        }
+
+        #medicine-dialog summary::after {
+            content: '+';
+            font-size: 24px
+        }
+
+        #medicine-dialog[open] summary::after {
+            content: '−'
+        }
+
+        #medicine-dialog summary:focus-visible {
+            outline: 2px solid #a91f2d;
+            outline-offset: 4px;
+            border-radius: 4px
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            order: 3;
+            flex: none
+        }
+
+        .theme-toggle,
+        .account-toggle {
+            font: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            min-height: 40px;
+            padding: 7px 12px;
+            border: 1px solid #ffffffaa;
+            border-radius: 8px;
+            background: transparent;
+            color: #fff
+        }
+
+        .theme-toggle:hover,
+        .account-toggle:hover {
+            background: #ffffff20
+        }
+
+        .account-dialog {
+            border: 0;
+            border-radius: 16px;
+            padding: 0;
+            max-width: min(440px, calc(100vw - 32px));
+            background: #fffdfa;
+            color: #302a29;
+            box-shadow: 0 20px 70px #0005
+        }
+
+        .account-dialog::backdrop {
+            background: #101820aa
+        }
+
+        .dialog-inner {
+            padding: 25px;
+            position: relative
+        }
+
+        .dialog-inner h2 {
+            font-size: 30px
+        }
+
+        .dialog-close {
+            position: absolute;
+            right: 17px;
+            top: 15px;
+            background: transparent;
+            border: 0;
+            color: inherit;
+            font-size: 26px
+        }
+
+        .dialog-ok {
+            background: #a91f2d;
+            color: white;
+            border: 0;
+            border-radius: 8px;
+            padding: 10px 18px;
+            font-weight: 700
+        }
+
+        @media(max-width:1250px) {
+            .bar {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                padding: 11px 18px;
+                gap: 8px;
+                position: relative
+            }
+
+            .brand {
+                margin: 0
+            }
+
+            .header-actions {
+                margin-left: auto;
+                order: 0
+            }
+
+            .theme-toggle,
+            .account-toggle {
+                min-height: 44px
+            }
+
+            .menu-toggle {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                order: 0;
+                border: 1px solid #fff;
+                background: #fff;
+                color: #98212a;
+                border-radius: 9px;
+                padding: 8px 12px;
+                font-weight: 700;
+                min-height: 44px
+            }
+
+            header nav {
+                display: none;
+                position: absolute;
+                top: calc(100% - 1px);
+                left: 0;
+                right: 0;
+                margin: 0;
+                padding: 12px 18px 18px;
+                background: #a91f2d;
+                box-shadow: 0 10px 24px #71352f20;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 7px;
+                max-height: calc(100vh - 60px);
+                overflow-y: auto
+            }
+
+            header nav.is-open {
+                display: grid
+            }
+
+            header nav a {
+                white-space: normal;
+                background: #fff;
+                color: #812029;
+                border: 1px solid #eadbd4;
+                border-radius: 8px;
+                padding: 11px;
+                min-height: 44px
+            }
+
+            header nav a:hover,
+            header nav a:focus-visible {
+                color: #812029
+            }
+        }
+
+        @media(max-width:450px) {
+            .bar {
+                padding: 9px 12px;
+                gap: 6px
+            }
+
+            .brand {
+                font-size: 19px
+            }
+
+            .brand small {
+                display: none
+            }
+
+            .theme-toggle,
+            .account-toggle {
+                padding: 7px 9px
+            }
+
+            .theme-toggle span {
+                display: none
+            }
+
+            .menu-toggle {
+                padding: 7px 9px;
+                gap: 5px
+            }
+        }
+
+        :root[data-theme="dark"] {
+            color-scheme: dark;
+            --ink: #f0f3f5;
+            --muted: #b3c0c9;
+            --green: #73baff;
+            --line: #45505a;
+            --cream: #252b31
+        }
+
+        [data-theme="dark"] body {
+            background: #20262c;
+            color: var(--ink)
+        }
+
+        [data-theme="dark"] header {
+            background: #162e48;
+            border-color: #28496a
+        }
+
+        [data-theme="dark"] header .brand i {
+            background: #e2f1ff;
+            color: #18527e
+        }
+
+        [data-theme="dark"] header .brand small {
+            color: #c4def5 !important
+        }
+
+        [data-theme="dark"] .hero {
+            background: #29323a
+        }
+
+        [data-theme="dark"] .hero p,
+        [data-theme="dark"] .card p,
+        [data-theme="dark"] .rules ul,
+        [data-theme="dark"] .price-help,
+        [data-theme="dark"] .example-note {
+            color: #bac7cf
+        }
+
+        [data-theme="dark"] .eyebrow {
+            color: #85c1fa
+        }
+
+        [data-theme="dark"] .card,
+        [data-theme="dark"] .example-card,
+        [data-theme="dark"] .tablewrap,
+        [data-theme="dark"] .search,
+        [data-theme="dark"] .copy,
+        [data-theme="dark"] .filter button,
+        [data-theme="dark"] .price-action,
+        [data-theme="dark"] .price-tools button,
+        [data-theme="dark"] .price-import-label {
+            background: #303943;
+            color: #e3edf4;
+            border-color: #4b5c69
+        }
+
+        [data-theme="dark"] .filter button.active,
+        [data-theme="dark"] .btn.primary,
+        [data-theme="dark"] .dialog-ok {
+            background: #286caa;
+            color: white;
+            border-color: #286caa
+        }
+
+        [data-theme="dark"] .tag {
+            background: #1b405b;
+            color: #a6d7ff
+        }
+
+        [data-theme="dark"] .code {
+            background: #242f38;
+            color: #cbe9ff;
+            border-color: #4c9bd7
+        }
+
+        [data-theme="dark"] .note {
+            background: #253d50;
+            color: #d7eaff
+        }
+
+        [data-theme="dark"] .medicine-note p {
+            color: #d7eaff
+        }
+
+        [data-theme="dark"] th {
+            background: #293d4d;
+            color: #d3eaff
+        }
+
+        [data-theme="dark"] td,
+        [data-theme="dark"] .line {
+            border-color: #45505a
+        }
+
+        [data-theme="dark"] .example-card summary,
+        [data-theme="dark"] .example-card blockquote b,
+        [data-theme="dark"] .procedure-group summary,
+        [data-theme="dark"] .source a,
+        [data-theme="dark"] .section-indicator,
+        [data-theme="dark"] #medicine-dialog summary {
+            color: #9ed1ff
+        }
+
+        [data-theme="dark"] .example-card blockquote {
+            color: #dce7ed;
+            border-color: #4f9bd1
+        }
+
+        [data-theme="dark"] .example-card .postscript {
+            background: #263039;
+            color: #bdcbd3
+        }
+
+        [data-theme="dark"] .example-card .postscript blockquote,
+        [data-theme="dark"] .example-card .postscript blockquote b,
+        [data-theme="dark"] .postscript>span {
+            color: #bdcbd3
+        }
+
+        [data-theme="dark"] .art-card,
+        [data-theme="dark"] .art-chip {
+            background: #34414b;
+            border-color: #546773;
+            color: #d9ebf7
+        }
+
+        [data-theme="dark"] .art-top,
+        [data-theme="dark"] .art-caption {
+            color: #c2d7e4
+        }
+
+        [data-theme="dark"] .art-symbol {
+            background: #284e6a;
+            color: #a0d4ff
+        }
+
+        [data-theme="dark"] .art-wave {
+            color: #8ac8f3
+        }
+
+        [data-theme="dark"] .art-orbit {
+            border-color: #5e849c
+        }
+
+        [data-theme="dark"] footer {
+            background: #172d40;
+            color: #bbd3e4
+        }
+
+        [data-theme="dark"] .account-dialog {
+            background: #303943;
+            color: #edf4f7
+        }
+
+        [data-theme="dark"] .price-status {
+            color: #9ed1ff
+        }
+
+        [data-theme="dark"] .price-editor input {
+            background: #202930;
+            color: #fff;
+            border-color: #7090a4
+        }
+
+        @media(hover:hover) and (pointer:fine) {
+            [data-theme="dark"] .collapsible-heading:hover {
+                background: #344a5b;
+                box-shadow: inset 0 0 0 1px #56758a
+            }
+
+            [data-theme="dark"] .copy:hover {
+                background: #3a5368
+            }
+        }
+
+        [data-theme="dark"].keyboard-nav .collapsible-heading:has(.section-heading-toggle:focus-visible) {
+            background: #344a5b;
+            outline-color: #a6d7ff
+        }
+
+        [data-theme="dark"] .procedure-group {
+            border-color: #465767
+        }
+
+        [data-theme="dark"] .procedure-group summary::after {
+            color: #9ed1ff
+        }
+
+        @media(max-width:1250px) {
+            [data-theme="dark"] header nav {
+                background: #162e48
+            }
+
+            [data-theme="dark"] header nav a {
+                background: #2b3d4c;
+                color: #e3f2ff;
+                border-color: #476174
+            }
+
+            [data-theme="dark"] header .menu-toggle {
+                background: #e0f0ff;
+                color: #183d5a;
+                border-color: #e0f0ff
+            }
+        }
+
+        @media(max-width:800px) {
+            [data-theme="dark"] .tablewrap {
+                background: transparent
+            }
+
+            [data-theme="dark"] .tablewrap tr {
+                background: #303943;
+                border-color: #4b5c69
+            }
+
+            [data-theme="dark"] #price-body td:nth-child(3),
+            [data-theme="dark"] #medicine-body td:first-child {
+                color: #c9e6ff
+            }
+
+            [data-theme="dark"] #medicine-body td:nth-child(2)::before,
+            [data-theme="dark"] #medicine-body td:nth-child(3)::before {
+                color: #bccbd5
+            }
+
+            [data-theme="dark"] .collapsible-heading.is-expanded {
+                background: #344a5b;
+                box-shadow: inset 0 0 0 1px #56758a
+            }
+
+            [data-theme="dark"] .collapsible-heading:not(.is-expanded) {
+                background: transparent;
+                box-shadow: none
+            }
+        }
+
+        .inspection-grid {
+            margin-top: 16px
+        }
+
+        .inspection-grid ul,
+        .inspection-grid ol,
+        .inspection-rp ul {
+            padding-left: 21px;
+            margin: 12px 0 0
+        }
+
+        .inspection-grid li,
+        .inspection-rp li {
+            margin: 8px 0
+        }
+
+        .inspection-channel,
+        .inspection-date {
+            font-size: 14px;
+            color: #6d605c
+        }
+
+        .inspection-date {
+            margin: 16px 0 0
+        }
+
+        [data-theme="dark"] .inspection-channel,
+        [data-theme="dark"] .inspection-date {
+            color: #bac7cf
+        }
+
+        .examples-grid {
+            align-items: start
+        }
+
+        .examples-grid>.example-card[open] {
+            grid-column: 1 / -1
+        }
+
+        @media(min-width:1251px) {
+            .bar {
+                max-width: 1400px;
+                gap: 12px
+            }
+
+            .bar nav {
+                gap: 14px;
+                min-width: 0
+            }
+
+            .bar nav a {
+                white-space: nowrap
+            }
+
+            .theme-toggle {
+                width: 88px;
+                flex: none
+            }
+        }
+
+        @media(max-width:1250px) {
+            .theme-toggle {
+                width: 80px;
+                flex: none
+            }
+        }
+
+        @media(max-width:450px) {
+            .theme-toggle {
+                width: 44px
+            }
+        }
+
+        .examples-grid {
+            display: block
+        }
+
+        .example-pair {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-bottom: 14px;
+            align-items: start
+        }
+
+        .example-item {
+            width: 100%;
+            min-height: 64px;
+            text-align: left;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 17px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            color: #82232b;
+            font-size: 17px;
+            font-weight: 750;
+            cursor: pointer
+        }
+
+        .example-item span {
+            font-size: 23px;
+            line-height: 1
+        }
+
+        .example-item:hover {
+            background: #fff5f2
+        }
+
+        .example-item:focus-visible {
+            outline: 2px solid #a91f2d;
+            outline-offset: 3px
+        }
+
+        .example-panel {
+            grid-column: 1 / -1;
+            padding: 20px
+        }
+
+        .example-panel[hidden] {
+            display: none !important
+        }
+
+        .example-pair .slot-1 {
+            grid-column: 1;
+            grid-row: 1
+        }
+
+        .example-pair .slot-2 {
+            grid-column: 2;
+            grid-row: 1
+        }
+
+        .example-pair .panel-1 {
+            grid-row: 2
+        }
+
+        .example-pair .panel-2 {
+            grid-row: 3
+        }
+
+        [data-theme="dark"] .example-item {
+            background: #303943;
+            border-color: #4b5c69;
+            color: #9ed1ff
+        }
+
+        [data-theme="dark"] .example-item:hover {
+            background: #3a5368
+        }
+
+        @media(max-width:800px) {
+            .example-pair {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 10px;
+                margin-bottom: 10px
+            }
+
+            .example-pair .slot-1 {
+                grid-column: 1;
+                grid-row: 1
+            }
+
+            .example-pair .panel-1 {
+                grid-column: 1;
+                grid-row: 2
+            }
+
+            .example-pair .slot-2 {
+                grid-column: 1;
+                grid-row: 3
+            }
+
+            .example-pair .panel-2 {
+                grid-column: 1;
+                grid-row: 4
+            }
+
+            .example-panel {
+                padding: 16px
+            }
+
+            .example-item {
+                min-height: 54px
+            }
+        }
+
+        @media(min-width:801px) {
+            .example-pair .panel-1[hidden]~.panel-2 {
+                grid-row: 2
+            }
+        }
+
+        #examples>.sectionhead>div,
+        #inspections>.sectionhead>div,
+        #medicines>.sectionhead>div {
+            flex: 1;
+            min-width: 0;
+        }
+
+        #examples>.sectionhead .sub,
+        #inspections>.sectionhead .sub,
+        #medicines>.sectionhead .sub {
+            max-width: none;
+        }
+
+        /* Крупный, адаптивный текст в полных сценах. */
+        #examples .example-panel blockquote {
+            font-size: clamp(1.125rem, 1rem + 0.85vw, 1.75rem);
+            line-height: 1.55;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="bar"><a class="brand" href="#top"><i>✚</i> пульс <small style="font-size:12px;color:#856e66">/
+                    RMRP</small></a>
+            <div class="header-actions"><button class="theme-toggle" type="button" aria-pressed="false"
+                    aria-label="Включить ночную тему">☾ <span>Ночь</span></button><button class="account-toggle"
+                    type="button" aria-haspopup="dialog">Вход</button></div><button class="menu-toggle"
+                aria-expanded="false" aria-controls="main-nav">Разделы <span aria-hidden="true">☰</span></button>
+            <nav id="main-nav" aria-label="Разделы"><a href="#commands">Команды</a><a href="#scenes">Отыгровки</a><a
+                    href="#procedures">Приём по шагам</a><a href="#medicines">Препараты</a><a href="#prices">Прайс</a><a
+                    href="#inspections">Проверки</a><a href="#examples">Примеры</a><a href="#rules">Памятка</a><a
+                    href="#sources">Источники</a></nav>
+        </div>
+    </header>
+    <main id="top">
+        <div class="hero">
+            <div class="shell herogrid">
+                <div>
+                    <div class="eyebrow">Полевой справочник · Таганский</div>
+                    <h1>Врач, которому <em>верят.</em></h1>
+                    <p>Короткие отыгровки, спокойный тон и внимание к пациенту. Всё, что нужно для уверенного приёма в
+                        ЦГБ.</p>
+                    <div class="actions"><a class="btn primary" href="#scenes">Открыть шаблоны</a><a class="btn"
+                            href="#commands">Разобрать команды</a></div>
+                </div>
+                <div class="illustration" aria-hidden="true">
+                    <div class="art-stage">
+                        <div class="art-orbit orbit-a"></div>
+                        <div class="art-orbit orbit-b"></div>
+                        <div class="art-card">
+                            <div class="art-top"><span>ЦГБ №3</span><span>RMRP</span></div>
+                            <div class="art-symbol">✚</div>
+                            <div class="art-wave"><svg viewBox="0 0 240 50" fill="none">
+                                    <path d="M0 27h65l10-15 12 30 14-37 12 22h127" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg></div>
+                            <div class="art-caption">СПРАВОЧНИК ВРАЧА</div>
+                        </div>
+                        <div class="art-chip chip-one">✦ &nbsp; Забота в деталях</div>
+                        <div class="art-chip chip-two">● &nbsp; На приёме</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="shell">
+            <section id="commands">
+                <div class="sectionhead">
+                    <div>
+                        <h2>Основы отыгровки</h2>
+                    </div>
+                    <p class="sub">Здесь указаны основные команды для взаимодействия в чате.</p>
+                </div>
+                <div class="grid">
+                    <article class="card"><span class="tag">Действие персонажа</span>
+                        <h3>/me</h3>
+                        <p>Опишите то, что делает ваш персонаж. Не решайте за пациента, чем закончилось действие.</p>
+                        <div class="code">/me достал бланк и подготовил его к заполнению</div><button
+                            class="copy">Скопировать</button>
+                    </article>
+                    <article class="card"><span class="tag">Обстановка и вопрос</span>
+                        <h3>/do</h3>
+                        <p>Опишите наблюдаемый факт или спросите о результате действия.</p>
+                        <div class="line"><span>/do Бланк медицинской карты лежит на столе.</span><button
+                                class="copy">Копировать</button></div>
+                        <div class="line"><span>/do Удалось осмотреть пациента?</span><button
+                                class="copy">Копировать</button></div>
+                    </article>
+                    <article class="card"><span class="tag">Неопределённый исход</span>
+                        <h3>/try</h3>
+                        <p>Для действия с возможностью неудачи, если команда доступна и подходит ситуации. Учитывайте
+                            результат.</p>
+                        <div class="code">/try попытался найти нужный бланк на столе</div><button
+                            class="copy">Скопировать</button>
+                    </article>
+                </div>
+                <div class="note"><strong>Обратите внимание.</strong> Системная анимация или действие может уже
+                    отображать нужную отыгровку. Проверяйте действующие правила и не дублируйте её без необходимости. Не
+                    приписывайте пациенту реакции через /me или /do.</div>
+            </section>
+            <section id="scenes">
+                <div class="sectionhead">
+                    <div>
+                        <div class="eyebrow">На каждый день</div>
+                        <h2>ОБЩИЕ РЕПЛИКИ</h2>
+                        <p class="sub">Скопируйте отдельную реплику или целую сцену. Адаптируйте под действия пациента и
+                            игровые механики.</p>
+                    </div><input class="search" type="search" placeholder="Поиск по ситуациям"
+                        aria-label="Поиск шаблонов">
+                </div>
+                <div class="filter" aria-label="Категории"><button class="active" data-filter="all">Все
+                        ситуации</button><button data-filter="приём">Приём</button><button
+                        data-filter="документы">Документы</button><button data-filter="помощь">Помощь</button><button
+                        data-filter="общение">Общение</button></div>
+                <div class="grid" id="scenegrid"></div>
+                <p id="empty">Ничего не найдено. Попробуйте другое слово или выберите «Все ситуации».</p>
+            </section>
+            <section id="procedures">
+                <div class="sectionhead">
+                    <div>
+                        <div class="eyebrow">Подробные сценарии</div>
+                        <h2>Работа с мед. книжками и справка от нарколога</h2>
+                        <p class="sub">Каждая реплика копируется отдельно. Задавайте вопросы последовательно и дождитесь
+                            ответа пациента.</p>
+                    </div>
+                </div>
+                <div id="procedure-content"></div>
+            </section>
+            <section id="medicines">
+                <div class="sectionhead">
+                    <div>
+                        <div class="eyebrow">Игровая памятка</div>
+                        <h2>Выдача препаратов.</h2>
+                        <p class="sub">Справочная таблица по предоставленному изображению.<br>Используйте её только для
+                            отыгровки в RMRP.</p>
+                    </div>
+                </div>
+                <div class="note medicine-note">
+                    <p><strong>Гражданские.</strong> Всегда спросите о противопоказаниях. Если их нет — глицин. Если
+                        есть — уточните их и выдайте специализированное лекарство.</p>
+                    <p><strong>Сотрудники силовых структур.</strong> Противопоказания не спрашиваем.</p>
+                </div>
+                <details id="medicine-dialog"></details><input id="medicine-search" class="search" type="search"
+                    placeholder="Поиск по жалобе или препарату" aria-label="Поиск препаратов">
+                <div class="tablewrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Вид боли</th>
+                                <th>Препарат</th>
+                                <th>Вид препарата</th>
+                            </tr>
+                        </thead>
+                        <tbody id="medicine-body"></tbody>
+                    </table>
+                </div>
+            </section>
+            <section id="prices">
+                <div class="sectionhead">
+                    <div>
+                        <div class="eyebrow">ЦГБ №3 · Таганский</div>
+                        <h2>Прайс больницы.</h2>
+                        <p class="sub">По предоставленному прейскуранту к приказу от 04.12.2026. Цены игровые,
+                            актуальность уточняйте у руководства.</p>
+                    </div><input id="price-search" class="search" type="search" placeholder="Поиск услуги"
+                        aria-label="Поиск услуги">
+                </div>
+                <div class="tablewrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>Услуга</th>
+                                <th>Стоимость</th>
+                                <th>Редактирование</th>
+                            </tr>
+                        </thead>
+                        <tbody id="price-body"></tbody>
+                    </table>
+                </div>
+            </section>
+            <section id="inspections">
+                <div class="sectionhead">
+                    <div>
+                        <div class="eyebrow">ОМК · памятка от 09.12.2026</div>
+                        <h2>Проверки госучреждений</h2>
+                        <p class="sub">Порядок выездной проверки государственных учреждений в рамках RP на Таганском.
+                        </p>
+                    </div>
+                </div>
+                <div class="inspection-intro note"><strong>Перед началом.</strong> Ознакомьтесь с действующими законами
+                    Таганского, уставом вашей организации и правилами проекта. Проверка проводится в рамках ролевого
+                    процесса.</div>
+                <div class="grid inspection-grid">
+                    <article class="card"><span class="tag">Подготовка</span>
+                        <h3>Перед проверкой</h3>
+                        <ul>
+                            <li>Уточните цель, основание и объём проверки.</li>
+                            <li>Согласуйте проверку с <strong>заведующим ОМК</strong> или <strong>заместителем
+                                    заведующего ОМК</strong>.</li>
+                            <li>Проверьте, разрешено ли проводить проверку в выбранное время и требуется ли заранее
+                                уведомить учреждение.</li>
+                        </ul>
+                    </article>
+                    <article class="card"><span class="tag">На месте</span>
+                        <h3>Во время проверки</h3>
+                        <ol>
+                            <li>Представьтесь, назовите должность и организацию.</li>
+                            <li>Спокойно сообщите цель и основание проверки.</li>
+                            <li>Проверьте сроки и актуальность медицинских книжек и справок от нарколога.</li>
+                            <li>Дайте сотрудникам возможность пояснить ситуацию и устранить нарушения.</li>
+                            <li>Не мешайте работе учреждения и не применяйте полномочия, которых у вас нет.</li>
+                        </ol>
+                    </article>
+                    <article class="card"><span class="tag">Завершение</span>
+                        <h3>После проверки</h3>
+                        <ul>
+                            <li>Подведите итоги и сообщите их ответственному лицу учреждения.</li>
+                            <li>Укажите срок исправления замечаний.</li>
+                            <li>Составьте отчёт и подайте его в канал отчётов по проверкам госструктур.</li>
+                            <li>При повторной проверке отметьте, устранены ли замечания.</li>
+                        </ul>
+                        <p class="inspection-channel">В предоставленной памятке название канала отображается сокращённо:
+                            «🩺 отчёт-по-проверкам-гос-стру…». Уточните полное название в спецсвязи.</p>
+                    </article>
+                </div>
+                <p class="inspection-date">Подробный пример от согласования до отчёта доступен в разделе «Примеры».</p>
+                <div class="note inspection-rp"><strong>Важно для RP</strong>
+                    <ul>
+                        <li>Не используйте OOC-информацию.</li>
+                        <li>Соблюдайте правила сервера, уважайте участников и избегайте провокаций.</li>
+                        <li>Не объявляйте учреждение виновным до завершения проверки.</li>
+                    </ul>
+                </div>
+                <p class="inspection-date">Основано на памятке, предоставленной пользователем как актуальной на
+                    09.12.2026. Сроки и полномочия сверяйте с действующими документами организации.</p>
+            </section>
+            <section id="examples">
+                <div class="sectionhead">
+                    <div>
+                        <div class="eyebrow">Примеры общения</div>
+                        <h2>Полные сцены отыгровки</h2>
+                        <p class="sub">Примеры диалогов двух участников. Реакции и итог показаны для примера. В игре
+                            дождитесь ответа собеседника и используйте доступные механики.</p>
+                    </div>
+                </div>
+                <div class="examples-grid">
+                    <div class="example-pair"><button type="button" class="example-item slot-1" aria-expanded="false"
+                            aria-controls="example-panel-1">Выдача таблеток гражданскому<span
+                                aria-hidden="true">+</span></button><button type="button" class="example-item slot-2"
+                            aria-expanded="false" aria-controls="example-panel-2">Оказание ПМП<span
+                                aria-hidden="true">+</span></button>
+                        <div id="example-panel-1" class="example-card example-panel panel-1" hidden>
+                            <blockquote>
+                                <p><b>Врач:</b> Здравствуйте! Что вас беспокоит?</p>
+                                <p><b>Пациент:</b> Здравствуйте. Мне бы таблетку, пожалуйста.</p>
+                                <p><b>Врач:</b> Есть ли у вас противопоказания к препаратам?</p>
+                                <p><b>Пациент:</b> Нет, противопоказаний нет.</p>
+                                <p><b>Врач:</b> Хорошо, я выдам вам глицин.</p>
+                                <p><b>Врач /me:</b> подготовил препарат и передал его пациенту</p>
+                                <p><b>Пациент /me:</b> принял таблетку из рук врача</p>
+                                <p><b>Пациент:</b> Спасибо за помощь!</p>
+                                <p><b>Врач:</b> Пожалуйста. Хорошего дня!</p>
+                            </blockquote>
+                            <aside class="postscript"><span>nonRP чат</span>
+                                <blockquote>
+                                    <p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p>
+                                    <p><b>Врач:</b> Спасибо за совместную игру!</p>
+                                </blockquote>
+                            </aside>
+                        </div>
+                        <div id="example-panel-2" class="example-card example-panel panel-2" hidden>
+                            <blockquote>
+                                <p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Вы меня слышите? Что случилось?</p>
+                                <p><b>Пострадавший:</b> Да... Меня сбила машина, нужна помощь.</p>
+                                <p><b>Врач:</b> Я рядом. Сейчас осмотрю вас и окажу первую помощь.</p>
+                                <p><b>Врач /me:</b> подошёл к пострадавшему и оценил обстановку</p>
+                                <p><b>Врач /do:</b> Рядом безопасно оказывать помощь?</p>
+                                <p><b>Пострадавший /do:</b> Да, движение остановлено, рядом безопасно.</p>
+                                <p><b>Врач /me:</b> открыл медицинскую сумку и подготовил оборудование для ПМП</p>
+                                <p><b>Врач:</b> Пожалуйста, оставайтесь со мной. Сейчас помогу.</p>
+                                <p><b>Врач /me:</b> достал дефибриллятор и приступил к оказанию первой помощи</p>
+                                <p><b>Врач /do:</b> Удалось оказать первую помощь?</p>
+                                <p><b>Пострадавший /do:</b> Да, помощь оказана.</p>
+                                <p><b>Пострадавший:</b> Мне уже лучше, спасибо.</p>
+                                <p><b>Врач:</b> Рад, что вам стало лучше. При необходимости обратитесь в больницу для
+                                    осмотра.</p>
+
+                            </blockquote>
+                            <aside class="postscript"><span>nonRP чат</span>
+                                <blockquote>
+                                    <p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p>
+                                    <p><b>Врач:</b> Спасибо за совместную игру!</p>
+                                </blockquote>
+                            </aside>
+                            <p class="example-note">Выполните ПМП через доступную игровую механику; исход согласуйте с
+                                участником.</p>
+                        </div>
+                    </div>
+                    <div class="example-pair"><button type="button" class="example-item slot-1" aria-expanded="false"
+                            aria-controls="example-panel-3">Оформление медицинской книжки<span
+                                aria-hidden="true">+</span></button><button type="button" class="example-item slot-2"
+                            aria-expanded="false" aria-controls="example-panel-4">Справка от врача-нарколога<span
+                                aria-hidden="true">+</span></button>
+                        <div id="example-panel-3" class="example-card example-panel panel-1" hidden>
+                            <blockquote>
+                                <p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Вы пришли оформить медицинскую книжку?</p>
+                                <p><b>Пациент:</b> Да, здравствуйте. Мне нужна новая медкнижка.</p>
+                                <p><b>Врач:</b> Предъявите, пожалуйста, документ и присаживайтесь.</p>
+                                <p><b>Пациент /me:</b> достал документ и передал его врачу</p>
+                                <p><b>Врач /me:</b> проверил документ и подготовил бланк</p>
+                                <p><b>Врач:</b> Есть ли у вас сейчас жалобы на здоровье?</p>
+                                <p><b>Пациент:</b> Нет, жалоб нет.</p>
+                                <p><b>Врач:</b> Состоите на учёте у врача? Есть хронические заболевания?</p>
+                                <p><b>Пациент:</b> Нет, не состою, заболеваний нет.</p>
+                                <p><b>Врач:</b> Принимаете ли вы сейчас лекарства?</p>
+                                <p><b>Пациент:</b> Нет.</p>
+                                <p><b>Врач:</b> Были ли за последний год операции или травмы?</p>
+                                <p><b>Пациент:</b> Нет, не было.</p>
+                                <p><b>Врач:</b> Есть аллергия на лекарства или продукты?</p>
+                                <p><b>Пациент:</b> Нет.</p>
+                                <p><b>Врач:</b> Проходили флюорографию за последний год?</p>
+                                <p><b>Пациент:</b> Да, проходил.</p>
+                                <p><b>Врач:</b> Курите или употребляете алкоголь?</p>
+                                <p><b>Пациент:</b> Не курю, алкоголь не употребляю.</p>
+                                <p><b>Врач:</b> Был ли у вас контакт с инфекционными больными за последние недели?</p>
+                                <p><b>Пациент:</b> Нет, не было.</p>
+                                <p><b>Врач:</b> Спасибо. Сейчас проведём осмотр.</p>
+                                <p><b>Врач /me:</b> подготовил инструменты и приступил к осмотру пациента</p>
+                                <p><b>Врач /do:</b> Удалось провести осмотр?</p>
+                                <p><b>Пациент /do:</b> Да, осмотр проведён.</p>
+                                <p><b>Врач:</b> Благодарю. Первичное оформление по прейскуранту бесплатно, сейчас
+                                    оформлю книжку.</p>
+                                <p><b>Врач /me:</b> заполнил медицинскую книжку и передал её пациенту</p>
+                                <p><b>Пациент /me:</b> взял медицинскую книжку</p>
+                                <p><b>Пациент:</b> Спасибо, до свидания!</p>
+                                <p><b>Врач:</b> Всего доброго!</p>
+                            </blockquote>
+                            <aside class="postscript"><span>nonRP чат</span>
+                                <blockquote>
+                                    <p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p>
+                                    <p><b>Врач:</b> Спасибо за совместную игру!</p>
+                                </blockquote>
+                            </aside>
+                        </div>
+                        <div id="example-panel-4" class="example-card example-panel panel-2" hidden>
+                            <blockquote>
+                                <p><b>Врач:</b> Здравствуйте! Вам нужна справка от врача-нарколога?</p>
+                                <p><b>Пациент:</b> Да, нужна справка для работы.</p>
+                                <p><b>Врач:</b> Предъявите документ, пожалуйста. Сначала задам вопросы, затем
+                                    потребуется сдать анализы.</p>
+                                <p><b>Пациент /me:</b> предъявил документ врачу</p>
+                                <p><b>Врач:</b> Употребляли ли вы когда-либо наркотические вещества?</p>
+                                <p><b>Пациент:</b> Нет.</p>
+                                <p><b>Врач:</b> Есть ли у вас зависимость от алкоголя?</p>
+                                <p><b>Пациент:</b> Нет.</p>
+                                <p><b>Врач:</b> Состоите ли вы на учёте у нарколога?</p>
+                                <p><b>Пациент:</b> Нет.</p>
+                                <p><b>Врач:</b> Проходили ли вы лечение от зависимостей?</p>
+                                <p><b>Пациент:</b> Нет.</p>
+                                <p><b>Врач:</b> Курите ли вы?</p>
+                                <p><b>Пациент:</b> Нет.</p>
+                                <p><b>Врач:</b> Принимаете ли психотропные препараты без назначения врача?</p>
+                                <p><b>Пациент:</b> Нет.</p>
+                                <p><b>Врач:</b> Бывали ли в вашей семье случаи зависимостей?</p>
+                                <p><b>Пациент:</b> Нет, насколько мне известно.</p>
+                                <p><b>Врач:</b> Спасибо. Пройдите, пожалуйста, к колбочкам в терапевтическом кабинете и
+                                    сдайте анализы.</p>
+                                <p><b>Пациент:</b> Хорошо, сейчас сдам.</p>
+                                <p><b>Пациент /do:</b> Анализ сдан через колбочки.</p>
+                                <p><b>Пациент:</b> Готово, анализ сдал.</p>
+                                <p><b>Врач /me:</b> подготовил бланк справки</p>
+                                <p><b>Врач /do:</b> Результат анализа доступен для проверки?</p>
+                                <p><b>Пациент /do:</b> Да, результат доступен.</p>
+                                <p><b>Врач /me:</b> проверил результат анализа</p>
+                                <p><b>Врач:</b> Спасибо. Оформляю справку.</p>
+                                <p><b>Врач /me:</b> заполнил справку и передал её пациенту</p>
+                                <p><b>Пациент /me:</b> взял справку и убрал в папку</p>
+                                <p><b>Пациент:</b> Спасибо!</p>
+                                <p><b>Врач:</b> Пожалуйста, хорошего дня!</p>
+                            </blockquote>
+                            <aside class="postscript"><span>nonRP чат</span>
+                                <blockquote>
+                                    <p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p>
+                                    <p><b>Врач:</b> Спасибо за совместную игру!</p>
+                                </blockquote>
+                            </aside>
+                        </div>
+                    </div>
+                    <div class="example-pair"><button type="button" class="example-item slot-1" aria-expanded="false"
+                            aria-controls="example-panel-5">Выезд в другую организацию · медкнижка<span
+                                aria-hidden="true">+</span></button><button type="button" class="example-item slot-2"
+                            aria-expanded="false" aria-controls="example-panel-6">Полная выездная проверка
+                            госучреждения<span aria-hidden="true">+</span></button>
+                        <div id="example-panel-5" class="example-card example-panel panel-1" hidden>
+                            <blockquote>
+                                <p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Прибыл для медицинской проверки
+                                    сотрудников. Вам требуется медкнижка?</p>
+                                <p><b>Сотрудник:</b> Здравствуйте. Да, мне нужно оформить новую.</p>
+                                <p><b>Врач:</b> Пожалуйста, предъявите документ. Я задам вопросы и проведу осмотр.</p>
+                                <p><b>Сотрудник /me:</b> предъявил документ врачу</p>
+                                <p><b>Врач /me:</b> проверил документ и приготовил бланк</p>
+                                <p><b>Врач:</b> Есть жалобы на здоровье? Состоите на учёте у врача или имеете
+                                    хронические заболевания?</p>
+                                <p><b>Сотрудник:</b> Нет, жалоб и хронических заболеваний нет, на учёте не состою.</p>
+                                <p><b>Врач:</b> Принимаете лекарства? Были операции или травмы за последний год?</p>
+                                <p><b>Сотрудник:</b> Лекарства не принимаю, операций и травм не было.</p>
+                                <p><b>Врач:</b> Есть аллергия на лекарства или продукты? Проходили флюорографию за
+                                    последний год?</p>
+                                <p><b>Сотрудник:</b> Аллергии нет, флюорографию проходил.</p>
+                                <p><b>Врач:</b> Курите или употребляете алкоголь? Контактировали с инфекционными
+                                    больными за последние недели?</p>
+                                <p><b>Сотрудник:</b> Не курю и не употребляю. Контактов не было.</p>
+                                <p><b>Врач:</b> Спасибо. Проведём осмотр.</p>
+                                <p><b>Врач /me:</b> подготовил оборудование и приступил к осмотру сотрудника</p>
+                                <p><b>Врач /do:</b> Удалось провести осмотр?</p>
+                                <p><b>Сотрудник /do:</b> Да, осмотр проведён.</p>
+                                <p><b>Врач:</b> Первичное оформление по прейскуранту бесплатно. Сейчас оформлю документ.
+                                </p>
+                                <p><b>Врач /me:</b> заполнил медицинскую книжку и передал её сотруднику</p>
+                                <p><b>Сотрудник /me:</b> принял медицинскую книжку</p>
+                                <p><b>Сотрудник:</b> Благодарю!</p>
+                                <p><b>Врач:</b> Пожалуйста. Удачной службы!</p>
+                            </blockquote>
+                            <aside class="postscript"><span>nonRP чат</span>
+                                <blockquote>
+                                    <p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p>
+                                    <p><b>Врач:</b> Спасибо за совместную игру!</p>
+                                </blockquote>
+                            </aside>
+                            <p class="example-note">Возможность оформления при выезде и порядок проверки уточняйте по
+                                действующим правилам ЦГБ и механикам сервера.</p>
+                        </div>
+                        <div id="example-panel-6" class="example-card example-panel panel-2" hidden>
+                            <blockquote>
+                                <p><b>Подготовка:</b> Врач уточняет цель, основание и объём проверки, сверяет
+                                    разрешённое время и необходимость уведомления учреждения по действующим правилам.
+                                </p>
+                                <p><b>Врач в спецсвязи:</b> Здравствуйте! Прошу согласовать выездную проверку
+                                    актуальности медкнижек и справок нарколога сотрудников <i>[название учреждения]</i>.
+                                    Основание — <i>[основание]</i>, планируемое время — <i>[время]</i>.</p>
+                                <p><b>Заведующий ОМК:</b> Здравствуйте. Проверку согласовываю. Уточните у учреждения
+                                    удобное время и порядок уведомления.</p>
+                                <p><b>Врач:</b> Принял, спасибо. Проверю время и уведомлю учреждение, если это
+                                    требуется.</p>
+                                <p><b>Врач /me:</b> уточнил порядок уведомления и подготовил документы для выездной
+                                    проверки</p>
+                                <p><b>Уведомление, если требуется:</b> Здравствуйте! Планируется проверка медицинских
+                                    документов сотрудников <i>[название учреждения]</i> в <i>[согласованное время]</i>.
+                                    Прошу сообщить, к кому обратиться по прибытии.</p>
+                                <p><b>Представитель учреждения:</b> Здравствуйте. Подходите в согласованное время, я
+                                    встречу вас и помогу организовать проверку.</p>
+                                <p><b>По прибытии. Врач:</b> Здравствуйте! Я <i>[имя, должность]</i>, сотрудник ЦГБ №3,
+                                    ОМК. Прибыл для согласованной проверки медицинских документов.</p>
+                                <p><b>Представитель учреждения:</b> Здравствуйте! Я ответственный за взаимодействие с
+                                    проверяющими. Какова цель проверки?</p>
+                                <p><b>Врач:</b> Цель — проверить актуальность медицинских книжек и справок от нарколога
+                                    сотрудников. Основание — <i>[согласованное основание]</i>. Постараюсь не мешать
+                                    работе учреждения.</p>
+                                <p><b>Представитель учреждения:</b> Понял. Организую предъявление документов, чтобы
+                                    сотрудники могли продолжать работу.</p>
+                                <p><b>Врач:</b> Благодарю. Пожалуйста, предъявите медицинскую книжку и справку от
+                                    нарколога для проверки сроков.</p>
+                                <p><b>Сотрудник учреждения:</b> Здравствуйте! Вот мои документы.</p>
+                                <p><b>Сотрудник /me:</b> достал медицинскую книжку и справку от нарколога и предъявил их
+                                    врачу</p>
+                                <p><b>Врач /me:</b> внимательно проверил данные и сроки действия предъявленных
+                                    документов</p>
+                                <p><b>Врач /do:</b> Что удалось установить при проверке документов?</p>
+                                <p><b>Сотрудник /do:</b> Медицинская книжка действительна. Срок действия справки от
+                                    нарколога истёк.</p>
+                                <p><b>Врач:</b> Спасибо. Вижу, срок действия справки истёк. Возможно, есть актуальный
+                                    документ или пояснение?</p>
+                                <p><b>Сотрудник:</b> Новую справку ещё не оформил. Смогу пройти проверку в больнице.</p>
+                                <p><b>Врач:</b> Понял вас. Отмечу это как замечание. Срок исправления —
+                                    <i>[согласованный срок]</i>. Пожалуйста, оформите документ в установленном порядке.
+                                </p>
+                                <p><b>Сотрудник:</b> Хорошо, постараюсь оформить к указанному сроку. Спасибо, что
+                                    объяснили.</p>
+                                <p><b>Врач /me:</b> зафиксировал результаты проверки документов, не прерывая работу
+                                    учреждения</p>
+                                <p><b>Врач представителю учреждения:</b> Проверка завершена. Выявлено замечание — у
+                                    одного сотрудника истёк срок справки от нарколога. Медкнижка этого сотрудника
+                                    действительна. Срок исправления — <i>[согласованный срок]</i>.</p>
+                                <p><b>Представитель учреждения:</b> Информацию принял. Сообщим сотруднику и проверим
+                                    оформление документа.</p>
+                                <p><b>Врач:</b> Благодарю за содействие. По итогам составлю отчёт. При повторной
+                                    проверке отмечу, устранено ли замечание.</p>
+                                <p><b>Врач /me:</b> поблагодарил представителя учреждения и подготовил отчёт о
+                                    проведённой проверке</p>
+                                <p><b>Пример содержания отчёта:</b> учреждение — <i>[название]</i>; дата и время —
+                                    <i>[дата, время]</i>; основание и согласование — <i>[данные]</i>; проверены —
+                                    <i>[фактически проверенные документы]</i>; замечание — истёк срок справки одного
+                                    сотрудника; пояснение сотрудника — планирует оформить новую; срок исправления —
+                                    <i>[согласованный срок]</i>; ответственное лицо уведомлено.</p>
+                                <p><b>Врач /me:</b> составил отчёт и разместил его в предназначенном для проверок канале
+                                    спецсвязи</p>
+                                <p><b>При повторной проверке:</b> врач проверяет наличие актуального документа и
+                                    указывает в новом отчёте, устранено ли замечание.</p>
+                            </blockquote>
+                            <aside class="postscript"><span>nonRP чат</span>
+                                <blockquote>
+                                    <p><b>Представитель:</b> Спасибо за интересную совместную отыгровку!</p>
+                                    <p><b>Врач:</b> И вам спасибо за сотрудничество!</p>
+                                </blockquote>
+                            </aside>
+                            <p class="example-note">Основание, сроки и порядок уведомления приведены как поля для
+                                заполнения. Сверяйте их с действующими правилами и полномочиями ОМК.</p>
+                        </div>
+                    </div>
+                    <div class="example-pair"><button type="button" class="example-item slot-1" aria-expanded="false"
+                            aria-controls="example-panel-7">Острая боль в области заднего прохода<span
+                                aria-hidden="true">+</span></button><button type="button" class="example-item slot-2"
+                            aria-expanded="false" aria-controls="example-panel-8">Человек потерял сознание<span
+                                aria-hidden="true">+</span></button>
+                        <div id="example-panel-7" class="example-card example-panel panel-1" hidden>
+                            <blockquote>
+                                <p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Чем могу вам помочь?</p>
+                                <p><b>Пациент:</b> Здравствуйте... Неловко говорить, но у меня сильно болит в области
+                                    заднего прохода.</p>
+                                <p><b>Врач:</b> Понимаю. Не переживайте, обсудим всё спокойно и без посторонних. Когда
+                                    началась боль?</p>
+                                <p><b>Пациент:</b> Сегодня утром. Сначала терпимо было, а сейчас стало значительно
+                                    сильнее.</p>
+                                <p><b>Врач:</b> Раньше такое случалось? Есть другие жалобы?</p>
+                                <p><b>Пациент:</b> Впервые. Из-за боли даже сидеть неудобно.</p>
+                                <p><b>Врач:</b> Хорошо. Предлагаю пройти в кабинет, где я проведу осмотр. Вы согласны?
+                                </p>
+                                <p><b>Пациент:</b> Да, согласен.</p>
+                                <p><b>Врач /me:</b> проводил пациента в кабинет и подготовил место для осмотра</p>
+                                <p><b>Врач:</b> Перед осмотром расскажу, что делаю. Если почувствуете дискомфорт — сразу
+                                    скажите.</p>
+                                <p><b>Врач /me:</b> надел перчатки и подготовил необходимые инструменты</p>
+                                <p><b>Врач /do:</b> Возможно провести осмотр?</p>
+                                <p><b>Пациент /do:</b> Пациент согласен, осмотр возможен.</p>
+                                <p><b>Врач /me:</b> аккуратно провёл осмотр пациента</p>
+                                <p><b>Врач /do:</b> Что удалось установить в ходе осмотра?</p>
+                                <p><b>Пациент /do:</b> Признаков тяжёлого повреждения нет. Пациент испытывает выраженный
+                                    дискомфорт.</p>
+                                <p><b>Врач:</b> Я вас осмотрел. Сейчас помогу облегчить состояние. Есть ли у вас
+                                    противопоказания к препаратам?</p>
+                                <p><b>Пациент:</b> Нет, противопоказаний нет.</p>
+                                <p><b>Врач:</b> Хорошо. Проведу необходимую помощь и потом ещё раз уточню самочувствие.
+                                </p>
+                                <p><b>Врач /me:</b> подготовил средства и аккуратно оказал пациенту необходимую помощь
+                                </p>
+                                <p><b>Врач /do:</b> Удалось ли облегчить состояние пациента?</p>
+                                <p><b>Пациент /do:</b> Да, после оказанной помощи боль постепенно уменьшилась.</p>
+                                <p><b>Врач:</b> Как вы себя чувствуете сейчас?</p>
+                                <p><b>Пациент:</b> Намного лучше. Боль почти прошла.</p>
+                                <p><b>Врач:</b> Рад это слышать. Если дискомфорт вернётся, обратитесь на повторный
+                                    осмотр.</p>
+                                <p><b>Пациент:</b> Спасибо, доктор! Вы действительно помогли и не заставили меня
+                                    чувствовать себя неловко.</p>
 
 
-</blockquote><aside class="postscript"><span>nonRP чат</span><blockquote><p><b>Игрок:</b> Спасибо за подробную отыгровку, было очень атмосферно!</p><p><b>Врач:</b> Пожалуйста, спасибо за встречную отыгровку!</p></blockquote></aside></div><div id="example-panel-8" class="example-card example-panel panel-2" hidden><blockquote>
-<p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Вы меня слышите?</p>
-<p><b>Врач /me:</b> подошёл к человеку и оценил обстановку вокруг</p>
-<p><b>Врач /do:</b> Вокруг безопасно? Человек реагирует на обращение?</p>
-<p><b>Пострадавший /do:</b> Место безопасно. Человек находится без сознания и не отвечает.</p>
-<p><b>Врач /me:</b> опустился рядом с пострадавшим и подготовил медицинскую сумку</p>
-<p><b>Врач /me:</b> проверил состояние пострадавшего</p>
-<p><b>Врач /do:</b> Что удалось определить при осмотре?</p>
-<p><b>Пострадавший /do:</b> Человек дышит, видимых повреждений нет.</p>
-<p><b>Врач:</b> Я рядом. Сейчас окажу вам помощь.</p>
-<p><b>Врач /me:</b> достал необходимое оборудование и приступил к оказанию помощи</p>
-<p><b>Врач /do:</b> Удалось ли стабилизировать состояние пострадавшего?</p>
-<p><b>Пострадавший /do:</b> Да, состояние постепенно стабилизируется.</p>
-<p><b>Врач /me:</b> продолжил наблюдать за состоянием пострадавшего</p>
-<p><b>Врач /do:</b> Приходит ли человек в сознание?</p>
-<p><b>Пострадавший /do:</b> Спустя некоторое время человек открывает глаза.</p>
-<p><b>Пострадавший:</b> Что произошло?.. Где я?</p>
-<p><b>Врач:</b> Вы потеряли сознание. Я врач, уже оказал вам помощь. Как вы себя чувствуете?</p>
-<p><b>Пострадавший:</b> Слабость ещё есть, но уже лучше.</p>
-<p><b>Врач:</b> Не торопитесь. Расскажите, что вы чувствовали перед тем, как потерять сознание?</p>
-<p><b>Пострадавший:</b> Закружилась голова, а потом я ничего не помню.</p>
-<p><b>Врач:</b> Понял вас. Я ещё раз проверю ваше состояние.</p>
-<p><b>Врач /me:</b> провёл повторный осмотр и проверил состояние пациента</p>
-<p><b>Врач /do:</b> Как пациент чувствует себя после повторного осмотра?</p>
-<p><b>Пострадавший /do:</b> Самочувствие улучшилось, слабость постепенно проходит.</p>
-<p><b>Врач:</b> Сейчас вам лучше. Если слабость вернётся или появятся новые жалобы, обратитесь в больницу.</p>
-<p><b>Пострадавший:</b> Спасибо, доктор! Хорошо, что вы оказались рядом и помогли.</p>
+                            </blockquote>
+                            <aside class="postscript"><span>nonRP чат</span>
+                                <blockquote>
+                                    <p><b>Игрок:</b> Спасибо за подробную отыгровку, было очень атмосферно!</p>
+                                    <p><b>Врач:</b> Пожалуйста, спасибо за встречную отыгровку!</p>
+                                </blockquote>
+                            </aside>
+                        </div>
+                        <div id="example-panel-8" class="example-card example-panel panel-2" hidden>
+                            <blockquote>
+                                <p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Вы меня слышите?</p>
+                                <p><b>Врач /me:</b> подошёл к человеку и оценил обстановку вокруг</p>
+                                <p><b>Врач /do:</b> Вокруг безопасно? Человек реагирует на обращение?</p>
+                                <p><b>Пострадавший /do:</b> Место безопасно. Человек находится без сознания и не
+                                    отвечает.</p>
+                                <p><b>Врач /me:</b> опустился рядом с пострадавшим и подготовил медицинскую сумку</p>
+                                <p><b>Врач /me:</b> проверил состояние пострадавшего</p>
+                                <p><b>Врач /do:</b> Что удалось определить при осмотре?</p>
+                                <p><b>Пострадавший /do:</b> Человек дышит, видимых повреждений нет.</p>
+                                <p><b>Врач:</b> Я рядом. Сейчас окажу вам помощь.</p>
+                                <p><b>Врач /me:</b> достал необходимое оборудование и приступил к оказанию помощи</p>
+                                <p><b>Врач /do:</b> Удалось ли стабилизировать состояние пострадавшего?</p>
+                                <p><b>Пострадавший /do:</b> Да, состояние постепенно стабилизируется.</p>
+                                <p><b>Врач /me:</b> продолжил наблюдать за состоянием пострадавшего</p>
+                                <p><b>Врач /do:</b> Приходит ли человек в сознание?</p>
+                                <p><b>Пострадавший /do:</b> Спустя некоторое время человек открывает глаза.</p>
+                                <p><b>Пострадавший:</b> Что произошло?.. Где я?</p>
+                                <p><b>Врач:</b> Вы потеряли сознание. Я врач, уже оказал вам помощь. Как вы себя
+                                    чувствуете?</p>
+                                <p><b>Пострадавший:</b> Слабость ещё есть, но уже лучше.</p>
+                                <p><b>Врач:</b> Не торопитесь. Расскажите, что вы чувствовали перед тем, как потерять
+                                    сознание?</p>
+                                <p><b>Пострадавший:</b> Закружилась голова, а потом я ничего не помню.</p>
+                                <p><b>Врач:</b> Понял вас. Я ещё раз проверю ваше состояние.</p>
+                                <p><b>Врач /me:</b> провёл повторный осмотр и проверил состояние пациента</p>
+                                <p><b>Врач /do:</b> Как пациент чувствует себя после повторного осмотра?</p>
+                                <p><b>Пострадавший /do:</b> Самочувствие улучшилось, слабость постепенно проходит.</p>
+                                <p><b>Врач:</b> Сейчас вам лучше. Если слабость вернётся или появятся новые жалобы,
+                                    обратитесь в больницу.</p>
+                                <p><b>Пострадавший:</b> Спасибо, доктор! Хорошо, что вы оказались рядом и помогли.</p>
 
 
-</blockquote><aside class="postscript"><span>nonRP чат</span><blockquote><p><b>Игрок:</b> Спасибо за классную RP-сцену и внимание к деталям!</p><p><b>Врач:</b> И вам спасибо за отличную отыгровку!</p></blockquote></aside><p class="example-note">Сцена без дефибриллятора. Реакция пациента и итог помощи показаны как пример.</p></div></div><div class="example-pair"><button type="button" class="example-item slot-1" aria-expanded="false" aria-controls="example-panel-9">Сильное отравление<span aria-hidden="true">+</span></button><button type="button" class="example-item slot-2" aria-expanded="false" aria-controls="example-panel-10">Пациент боится осмотра<span aria-hidden="true">+</span></button><div id="example-panel-9" class="example-card example-panel panel-1" hidden><blockquote>
-<p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Расскажите, что с вами произошло.</p>
-<p><b>Пациент:</b> Здравствуйте... После еды резко стало плохо. Кажется, я отравился.</p>
-<p><b>Врач:</b> Когда появились симптомы и что именно вас беспокоит?</p>
-<p><b>Пациент:</b> Около часа назад. Сильно болит живот и тошнит.</p>
-<p><b>Врач:</b> Понял. Ранее у вас были похожие случаи?</p>
-<p><b>Пациент:</b> Нет, такое впервые.</p>
-<p><b>Врач:</b> Есть ли у вас противопоказания к препаратам?</p>
-<p><b>Пациент:</b> Да, у меня есть противопоказания.</p>
-<p><b>Врач:</b> Уточните, пожалуйста, какие именно. Я учту это при оказании помощи.</p>
-<p><b>Пациент:</b> У меня аллергия на один препарат, сейчас назову его.</p>
-<p><b>Врач:</b> Спасибо. Я проведу осмотр и подберу специализированное средство с учётом ваших противопоказаний.</p>
-<p><b>Врач /me:</b> подготовил медицинское оборудование и приступил к осмотру пациента</p>
-<p><b>Врач /do:</b> Удалось провести осмотр?</p>
-<p><b>Пациент /do:</b> Да, пациент отвечает на вопросы, осмотр проведён.</p>
-<p><b>Врач:</b> Я вас осмотрел. Сейчас окажу необходимую помощь, оставайтесь со мной.</p>
-<p><b>Врач /me:</b> подготовил специализированное игровое средство с учётом противопоказаний пациента</p>
-<p><b>Врач /me:</b> оказал пациенту помощь и передал подготовленное средство</p>
-<p><b>Врач /do:</b> Удалось ли оказать помощь и как меняется состояние пациента?</p>
-<p><b>Пациент /do:</b> Да, помощь оказана. Тошнота и боль постепенно уменьшаются.</p>
-<p><b>Врач:</b> Как вы себя чувствуете сейчас?</p>
-<p><b>Пациент:</b> Уже значительно лучше, тошнота проходит.</p>
-<p><b>Врач /me:</b> повторно проверил состояние пациента</p>
-<p><b>Врач /do:</b> Как пациент чувствует себя после повторного осмотра?</p>
-<p><b>Пациент /do:</b> Состояние улучшилось, пациент чувствует себя удовлетворительно.</p>
-<p><b>Врач:</b> Хорошо. Если жалобы вернутся, обратитесь в больницу на повторный осмотр.</p>
-<p><b>Пациент:</b> Спасибо, доктор! Вы меня очень выручили.</p>
+                            </blockquote>
+                            <aside class="postscript"><span>nonRP чат</span>
+                                <blockquote>
+                                    <p><b>Игрок:</b> Спасибо за классную RP-сцену и внимание к деталям!</p>
+                                    <p><b>Врач:</b> И вам спасибо за отличную отыгровку!</p>
+                                </blockquote>
+                            </aside>
+                            <p class="example-note">Сцена без дефибриллятора. Реакция пациента и итог помощи показаны
+                                как пример.</p>
+                        </div>
+                    </div>
+                    <div class="example-pair"><button type="button" class="example-item slot-1" aria-expanded="false"
+                            aria-controls="example-panel-9">Сильное отравление<span
+                                aria-hidden="true">+</span></button><button type="button" class="example-item slot-2"
+                            aria-expanded="false" aria-controls="example-panel-10">Пациент боится осмотра<span
+                                aria-hidden="true">+</span></button>
+                        <div id="example-panel-9" class="example-card example-panel panel-1" hidden>
+                            <blockquote>
+                                <p><b>Врач:</b> Здравствуйте! Я врач ЦГБ №3. Расскажите, что с вами произошло.</p>
+                                <p><b>Пациент:</b> Здравствуйте... После еды резко стало плохо. Кажется, я отравился.
+                                </p>
+                                <p><b>Врач:</b> Когда появились симптомы и что именно вас беспокоит?</p>
+                                <p><b>Пациент:</b> Около часа назад. Сильно болит живот и тошнит.</p>
+                                <p><b>Врач:</b> Понял. Ранее у вас были похожие случаи?</p>
+                                <p><b>Пациент:</b> Нет, такое впервые.</p>
+                                <p><b>Врач:</b> Есть ли у вас противопоказания к препаратам?</p>
+                                <p><b>Пациент:</b> Да, у меня есть противопоказания.</p>
+                                <p><b>Врач:</b> Уточните, пожалуйста, какие именно. Я учту это при оказании помощи.</p>
+                                <p><b>Пациент:</b> У меня аллергия на один препарат, сейчас назову его.</p>
+                                <p><b>Врач:</b> Спасибо. Я проведу осмотр и подберу специализированное средство с учётом
+                                    ваших противопоказаний.</p>
+                                <p><b>Врач /me:</b> подготовил медицинское оборудование и приступил к осмотру пациента
+                                </p>
+                                <p><b>Врач /do:</b> Удалось провести осмотр?</p>
+                                <p><b>Пациент /do:</b> Да, пациент отвечает на вопросы, осмотр проведён.</p>
+                                <p><b>Врач:</b> Я вас осмотрел. Сейчас окажу необходимую помощь, оставайтесь со мной.
+                                </p>
+                                <p><b>Врач /me:</b> подготовил специализированное игровое средство с учётом
+                                    противопоказаний пациента</p>
+                                <p><b>Врач /me:</b> оказал пациенту помощь и передал подготовленное средство</p>
+                                <p><b>Врач /do:</b> Удалось ли оказать помощь и как меняется состояние пациента?</p>
+                                <p><b>Пациент /do:</b> Да, помощь оказана. Тошнота и боль постепенно уменьшаются.</p>
+                                <p><b>Врач:</b> Как вы себя чувствуете сейчас?</p>
+                                <p><b>Пациент:</b> Уже значительно лучше, тошнота проходит.</p>
+                                <p><b>Врач /me:</b> повторно проверил состояние пациента</p>
+                                <p><b>Врач /do:</b> Как пациент чувствует себя после повторного осмотра?</p>
+                                <p><b>Пациент /do:</b> Состояние улучшилось, пациент чувствует себя удовлетворительно.
+                                </p>
+                                <p><b>Врач:</b> Хорошо. Если жалобы вернутся, обратитесь в больницу на повторный осмотр.
+                                </p>
+                                <p><b>Пациент:</b> Спасибо, доктор! Вы меня очень выручили.</p>
 
 
-</blockquote><aside class="postscript"><span>nonRP чат</span><blockquote><p><b>Игрок:</b> Спасибо за подробную RP-отыгровку, мне очень понравилось!</p><p><b>Врач:</b> Спасибо и вам за отыгровку!</p></blockquote></aside></div><div id="example-panel-10" class="example-card example-panel panel-2" hidden><blockquote>
-<p><b>Врач:</b> Здравствуйте! Чем я могу вам помочь?</p>
-<p><b>Пациент:</b> Мне нужна медкнижка, но я боюсь осмотра.</p>
-<p><b>Врач:</b> Понимаю. Я буду объяснять каждый шаг. Мы можем начать с нескольких вопросов, хорошо?</p>
-<p><b>Пациент:</b> Да, так спокойнее.</p>
-<p><b>Врач:</b> Есть ли у вас сейчас жалобы на здоровье?</p>
-<p><b>Пациент:</b> Нет, всё нормально.</p>
-<p><b>Врач:</b> Состоите на учёте, есть хронические заболевания или принимаете лекарства?</p><p><b>Пациент:</b> Нет, ничего из этого.</p><p><b>Врач:</b> Были операции или травмы за год? Есть аллергия на лекарства или продукты?</p><p><b>Пациент:</b> Не было. Аллергии тоже нет.</p><p><b>Врач:</b> Флюорографию за год проходили? Курите или употребляете алкоголь?</p><p><b>Пациент:</b> Проходил. Не курю и не употребляю.</p><p><b>Врач:</b> Был контакт с инфекционными больными за последние недели?</p><p><b>Пациент:</b> Нет.</p><p><b>Врач:</b> Спасибо. Готовы перейти к осмотру?</p><p><b>Пациент:</b> Да, теперь готов.</p><p><b>Врач /me:</b> подготовил инструменты и приступил к осмотру пациента</p><p><b>Врач /do:</b> Удалось провести осмотр?</p><p><b>Пациент /do:</b> Да, осмотр проведён.</p><p><b>Врач /me:</b> оформил медицинскую книжку и передал её пациенту</p><p><b>Пациент:</b> Спасибо, вы мне очень помогли.</p><p><b>Врач:</b> Пожалуйста. Хорошего вам дня!</p>
-</blockquote><aside class="postscript"><span>nonRP чат</span><blockquote><p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p><p><b>Врач:</b> Спасибо за совместную игру!</p></blockquote></aside></div></div></div></section>
-<section id="rules"><div class="sectionhead"><div><div class="eyebrow">Коротко о главном</div><h2>Памятка на смену.</h2></div><p class="sub">Общие принципы RP и ориентиры из памятки ЦГБ №3.</p></div><div class="rules"><article class="card"><span class="tag">Каждому игроку</span><h3>Уважайте ситуацию</h3><ul><li>Разделяйте игровые знания персонажа и сведения вне игры. Не используйте OOC-информацию как IC.</li><li>Давайте другим игрокам возможность ответить и повлиять на совместное действие.</li><li>Не выходите из игры намеренно, чтобы избежать RP-ситуации. При споре используйте предусмотренные каналы поддержки.</li><li>Не причиняйте вред без игровой причины. Правила зон и исключения сверяйте на форуме.</li><li>Не раскрывайте пароли, коды и личные данные в игровых чатах.</li></ul></article><article class="card"><span class="tag">Сотруднику ЦГБ</span><h3>Работайте спокойно</h3><ul><li>Представьтесь, узнайте цель визита и объясните следующий шаг.</li><li>Соблюдайте внутренний устав, требования к форме и указания руководства в рамках правил проекта.</li><li>Объясняйте стоимость платной услуги заранее и уточняйте актуальные цены и полномочия.</li><li>При выдаче препарата следуйте внутренней памятке ЦГБ и игровым механикам. Проверяйте актуальность требований.</li><li>Для отчётности и рации используйте действующий порядок своего отдела.</li></ul></article></div><div class="note">Справочник создан для игры. Это не медицинская инструкция. При расхождениях приоритет у актуальных правил проекта, механик и внутреннего устава вашей организации.</div></section>
-<section id="sources" class="source"><div class="sectionhead"><div><div class="eyebrow">Проверяйте перед сменой</div><h2>Полезные источники.</h2></div></div><div class="grid"><article class="card"><h3>Правила проекта</h3><p>Действующие ограничения, RP-правила и исключения.</p><a href="https://forum.rmrp.ru/threads/pravila-proekta.42266/" target="_blank" rel="noopener">Открыть правила</a></article><article class="card"><h3>Команды и отыгровка</h3><p>Рекомендации по /me, /do и /try на форуме проекта.</p><a href="https://forum.rmrp.ru/threads/kak-pravilno-otygryvat-rp.67559/" target="_blank" rel="noopener">Открыть руководство</a></article><article class="card"><h3>Памятка ЦГБ №3</h3><p>Лекция и материалы больницы для сотрудников Таганского.</p><a href="https://mrunoguy.github.io/cgb3tagan/" target="_blank" rel="noopener">Открыть памятку</a></article></div></section></div></main><dialog class="account-dialog" aria-labelledby="account-title"><div class="dialog-inner"><button type="button" class="dialog-close" aria-label="Закрыть">×</button><span class="tag">В разработке</span><h2 id="account-title">Вход пользователя</h2><p>Здесь появится вход для сотрудников и посетителей. Способ авторизации и разграничение прав ещё предстоит определить.</p><p>Пока цены меняются только в вашем браузере. Вход и ограничения доступа не подключены.</p><button class="dialog-ok" type="button">Понятно</button></div></dialog><footer><div class="shell"><div><strong>✚ &nbsp; пульс / RMRP</strong><br>Справочник для уверенной игры за врача.</div><div>Создано для ролевой игры · Неофициальный проект</div></div></footer>
-<script>
-const data=[
-['приём','Первое обращение','Поприветствуйте пациента и уточните, что ему требуется.',`Здравствуйте! Я врач ЦГБ №3. Чем могу помочь?\nПрисаживайтесь, пожалуйста. Сейчас всё уточним.`],
-['приём','Уточнить жалобы','Помогает сделать осмотр живым и коротким.',`Что вас беспокоит? Давно появились симптомы?\nХорошо, я вас понял. Давайте проведём осмотр.`],
-['приём','Быстрый осмотр','Оставьте пациенту возможность ответить.',`/me подготовил инструменты и приступил к осмотру\n/do Удалось провести осмотр?\nХорошо, осмотр завершён. Сейчас расскажу о дальнейших действиях.`],
-['документы','Медицинская книжка','Проверьте документы и выполните действия через механику игры.',`Здравствуйте! Для оформления медкнижки потребуется ваш документ.\n/me проверил документ и подготовил бланк\nСейчас проведём осмотр и оформим книжку.`],
-['документы','Выдача медкнижки','Завершите после фактического оформления в игре.',`/me заполнил медицинскую книжку и передал её пациенту\nГотово, ваша медицинская книжка оформлена. Хорошего дня!`],
-['документы','Справка от нарколога','Игровой осмотр и выдача справки по доступной механике.',`Здравствуйте! Вам нужна справка от нарколога? Приготовьте, пожалуйста, документ.\n/me подготовил необходимые материалы для проверки\n/do Проверка проведена?\nОформляю справку, одну минуту.`],
-['документы','Повторная выдача','Уточните правила и стоимость в вашей организации.',`Вам нужна повторная выдача документа? Уточните, пожалуйста, какого именно.\nСейчас проверю порядок оформления и стоимость.`],
-['помощь','Выдача препарата','Для гражданского пациента уточните противопоказания по памятке ЦГБ.',`Вам требуется лекарство? Есть ли у вас противопоказания?\n/me подготовил препарат к выдаче\nСейчас передам вам препарат.`],
-['помощь','Человеку стало плохо','Сначала оцените игровую обстановку и безопасность.',`Я врач, сейчас помогу. Что произошло?\n/me подошёл к пострадавшему и оценил его состояние\n/do Пострадавший в сознании?`],
-['помощь','Первая помощь','Не объявляйте успешное лечение за пациента.',`/me подготовил оборудование для оказания помощи\n/me приступил к оказанию первой помощи\n/do Удалось оказать помощь?\nОставайтесь со мной, помощь оказывается.`],
-['общение','Пациент торопится','Спокойный ответ с понятным следующим шагом.',`Понимаю, что вы спешите. Постараемся провести приём как можно быстрее.\nПожалуйста, подготовьте документ.`],
-['общение','Очередь','Объясните порядок без лишнего напряжения.',`Здравствуйте! Я вас вижу. Пожалуйста, дождитесь своей очереди, и я вас приму.\nБлагодарю за ожидание.`],
-['общение','Отказ или ограничения','Используйте, когда услуга недоступна по установленным правилам.',`К сожалению, сейчас я не могу оформить этот документ.\nПожалуйста, обратитесь к профильному сотруднику или уточните условия на стойке.`],
-['общение','Завершение приёма','Простой и доброжелательный финал.',`На этом приём завершён. У вас остались вопросы?\nБерегите себя, хорошего дня!`]
-];let category='all';const container=document.querySelector('#scenegrid'),search=document.querySelector('.search');function render(){const q=search.value.toLowerCase().trim();container.innerHTML='';data.filter(x=>(category==='all'||x[0]===category)&&x.join(' ').toLowerCase().includes(q)).forEach(([cat,title,desc,lines])=>{let card=document.createElement('article');card.className='card';let tag=document.createElement('span');tag.className='tag';tag.textContent=cat;let h=document.createElement('h3');h.textContent=title;let p=document.createElement('p');p.textContent=desc;let code=document.createElement('div');code.className='code';code.textContent=lines;let b=document.createElement('button');b.className='copy';b.textContent='Скопировать сцену';card.append(tag,h,p,code,b);lines.split('\n').filter(Boolean).forEach(line=>{let row=document.createElement('div');row.className='line';let span=document.createElement('span');span.textContent=line;let btn=document.createElement('button');btn.className='copy';btn.textContent='Копировать';row.append(span,btn);card.append(row)});container.append(card)});document.querySelector('#empty').style.display=container.children.length?'none':'block'}document.querySelector('.filter').addEventListener('click',e=>{if(!e.target.dataset.filter)return;category=e.target.dataset.filter;document.querySelectorAll('.filter button').forEach(b=>b.classList.toggle('active',b===e.target));render()});search.addEventListener('input',render);document.addEventListener('click',async e=>{if(!e.target.matches('.copy'))return;let b=e.target,t=b.parentElement.classList.contains('line')?b.parentElement.querySelector('span').textContent:b.parentElement.querySelector('.code').textContent;let ok=false;try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(t);ok=true}}catch{}if(!ok){let a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.top='0';a.style.left='0';a.style.opacity='0';document.body.append(a);a.focus();a.select();a.setSelectionRange(0,a.value.length);try{ok=document.execCommand('copy')}catch{}a.remove()}let old=b.dataset.label||b.textContent;b.dataset.label=old;b.textContent=ok?'Скопировано ✓':'Не удалось';b.setAttribute('aria-label',ok?'Текст скопирован':'Не удалось скопировать текст');setTimeout(()=>{b.textContent=old;b.removeAttribute('aria-label')},2500)});render();
-const mt=document.querySelector('.menu-toggle'),mn=document.querySelector('#main-nav');mt.addEventListener('click',()=>{let open=mt.getAttribute('aria-expanded')!=='true';mt.setAttribute('aria-expanded',String(open));mn.classList.toggle('is-open',open)});mn.addEventListener('click',e=>{if(e.target.closest('a')){mt.setAttribute('aria-expanded','false');mn.classList.remove('is-open')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){mt.setAttribute('aria-expanded','false');mn.classList.remove('is-open')}});
-</script><script src="supplement.js"></script><script src="sections.js"></script><script src="price-editor.js"></script><script src="theme.js"></script><script src="examples.js"></script></body></html>
+                            </blockquote>
+                            <aside class="postscript"><span>nonRP чат</span>
+                                <blockquote>
+                                    <p><b>Игрок:</b> Спасибо за подробную RP-отыгровку, мне очень понравилось!</p>
+                                    <p><b>Врач:</b> Спасибо и вам за отыгровку!</p>
+                                </blockquote>
+                            </aside>
+                        </div>
+                        <div id="example-panel-10" class="example-card example-panel panel-2" hidden>
+                            <blockquote>
+                                <p><b>Врач:</b> Здравствуйте! Чем я могу вам помочь?</p>
+                                <p><b>Пациент:</b> Мне нужна медкнижка, но я боюсь осмотра.</p>
+                                <p><b>Врач:</b> Понимаю. Я буду объяснять каждый шаг. Мы можем начать с нескольких
+                                    вопросов, хорошо?</p>
+                                <p><b>Пациент:</b> Да, так спокойнее.</p>
+                                <p><b>Врач:</b> Есть ли у вас сейчас жалобы на здоровье?</p>
+                                <p><b>Пациент:</b> Нет, всё нормально.</p>
+                                <p><b>Врач:</b> Состоите на учёте, есть хронические заболевания или принимаете
+                                    лекарства?</p>
+                                <p><b>Пациент:</b> Нет, ничего из этого.</p>
+                                <p><b>Врач:</b> Были операции или травмы за год? Есть аллергия на лекарства или
+                                    продукты?</p>
+                                <p><b>Пациент:</b> Не было. Аллергии тоже нет.</p>
+                                <p><b>Врач:</b> Флюорографию за год проходили? Курите или употребляете алкоголь?</p>
+                                <p><b>Пациент:</b> Проходил. Не курю и не употребляю.</p>
+                                <p><b>Врач:</b> Был контакт с инфекционными больными за последние недели?</p>
+                                <p><b>Пациент:</b> Нет.</p>
+                                <p><b>Врач:</b> Спасибо. Готовы перейти к осмотру?</p>
+                                <p><b>Пациент:</b> Да, теперь готов.</p>
+                                <p><b>Врач /me:</b> подготовил инструменты и приступил к осмотру пациента</p>
+                                <p><b>Врач /do:</b> Удалось провести осмотр?</p>
+                                <p><b>Пациент /do:</b> Да, осмотр проведён.</p>
+                                <p><b>Врач /me:</b> оформил медицинскую книжку и передал её пациенту</p>
+                                <p><b>Пациент:</b> Спасибо, вы мне очень помогли.</p>
+                                <p><b>Врач:</b> Пожалуйста. Хорошего вам дня!</p>
+                            </blockquote>
+                            <aside class="postscript"><span>nonRP чат</span>
+                                <blockquote>
+                                    <p><b>Игрок:</b> Спасибо за интересную RP-отыгровку!</p>
+                                    <p><b>Врач:</b> Спасибо за совместную игру!</p>
+                                </blockquote>
+                            </aside>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="rules">
+                <div class="sectionhead">
+                    <div>
+                        <div class="eyebrow">Коротко о главном</div>
+                        <h2>Памятка на смену.</h2>
+                    </div>
+                    <p class="sub">Общие принципы RP и ориентиры из памятки ЦГБ №3.</p>
+                </div>
+                <div class="rules">
+                    <article class="card"><span class="tag">Каждому игроку</span>
+                        <h3>Уважайте ситуацию</h3>
+                        <ul>
+                            <li>Разделяйте игровые знания персонажа и сведения вне игры. Не используйте OOC-информацию
+                                как IC.</li>
+                            <li>Давайте другим игрокам возможность ответить и повлиять на совместное действие.</li>
+                            <li>Не выходите из игры намеренно, чтобы избежать RP-ситуации. При споре используйте
+                                предусмотренные каналы поддержки.</li>
+                            <li>Не причиняйте вред без игровой причины. Правила зон и исключения сверяйте на форуме.
+                            </li>
+                            <li>Не раскрывайте пароли, коды и личные данные в игровых чатах.</li>
+                        </ul>
+                    </article>
+                    <article class="card"><span class="tag">Сотруднику ЦГБ</span>
+                        <h3>Работайте спокойно</h3>
+                        <ul>
+                            <li>Представьтесь, узнайте цель визита и объясните следующий шаг.</li>
+                            <li>Соблюдайте внутренний устав, требования к форме и указания руководства в рамках правил
+                                проекта.</li>
+                            <li>Объясняйте стоимость платной услуги заранее и уточняйте актуальные цены и полномочия.
+                            </li>
+                            <li>При выдаче препарата следуйте внутренней памятке ЦГБ и игровым механикам. Проверяйте
+                                актуальность требований.</li>
+                            <li>Для отчётности и рации используйте действующий порядок своего отдела.</li>
+                        </ul>
+                    </article>
+                </div>
+                <div class="note">Справочник создан для игры. Это не медицинская инструкция. При расхождениях приоритет
+                    у актуальных правил проекта, механик и внутреннего устава вашей организации.</div>
+            </section>
+            <section id="sources" class="source">
+                <div class="sectionhead">
+                    <div>
+                        <div class="eyebrow">Проверяйте перед сменой</div>
+                        <h2>Полезные источники.</h2>
+                    </div>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Правила проекта</h3>
+                        <p>Действующие ограничения, RP-правила и исключения.</p><a
+                            href="https://forum.rmrp.ru/threads/pravila-proekta.42266/" target="_blank"
+                            rel="noopener">Открыть правила</a>
+                    </article>
+                    <article class="card">
+                        <h3>Команды и отыгровка</h3>
+                        <p>Рекомендации по /me, /do и /try на форуме проекта.</p><a
+                            href="https://forum.rmrp.ru/threads/kak-pravilno-otygryvat-rp.67559/" target="_blank"
+                            rel="noopener">Открыть руководство</a>
+                    </article>
+                    <article class="card">
+                        <h3>Памятка ЦГБ №3</h3>
+                        <p>Лекция и материалы больницы для сотрудников Таганского.</p><a
+                            href="https://mrunoguy.github.io/cgb3tagan/" target="_blank" rel="noopener">Открыть
+                            памятку</a>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+    <dialog class="account-dialog" aria-labelledby="account-title">
+        <div class="dialog-inner"><button type="button" class="dialog-close" aria-label="Закрыть">×</button><span
+                class="tag">В разработке</span>
+            <h2 id="account-title">Вход пользователя</h2>
+            <p>Здесь появится вход для сотрудников и посетителей. Способ авторизации и разграничение прав ещё предстоит
+                определить.</p>
+            <p>Пока цены меняются только в вашем браузере. Вход и ограничения доступа не подключены.</p><button
+                class="dialog-ok" type="button">Понятно</button>
+        </div>
+    </dialog>
+    <footer>
+        <div class="shell">
+            <div><strong>✚ &nbsp; пульс / RMRP</strong><br>Справочник для уверенной игры за врача.</div>
+            <div>Создано для ролевой игры · Неофициальный проект</div>
+        </div>
+    </footer>
+    <script>
+        const data = [
+            ['приём', 'Первое обращение', 'Поприветствуйте пациента и уточните, что ему требуется.', `Здравствуйте! Я врач ЦГБ №3. Чем могу помочь?\nПрисаживайтесь, пожалуйста. Сейчас всё уточним.`],
+            ['приём', 'Уточнить жалобы', 'Помогает сделать осмотр живым и коротким.', `Что вас беспокоит? Давно появились симптомы?\nХорошо, я вас понял. Давайте проведём осмотр.`],
+            ['приём', 'Быстрый осмотр', 'Оставьте пациенту возможность ответить.', `/me подготовил инструменты и приступил к осмотру\n/do Удалось провести осмотр?\nХорошо, осмотр завершён. Сейчас расскажу о дальнейших действиях.`],
+            ['документы', 'Медицинская книжка', 'Проверьте документы и выполните действия через механику игры.', `Здравствуйте! Для оформления медкнижки потребуется ваш документ.\n/me проверил документ и подготовил бланк\nСейчас проведём осмотр и оформим книжку.`],
+            ['документы', 'Выдача медкнижки', 'Завершите после фактического оформления в игре.', `/me заполнил медицинскую книжку и передал её пациенту\nГотово, ваша медицинская книжка оформлена. Хорошего дня!`],
+            ['документы', 'Справка от нарколога', 'Игровой осмотр и выдача справки по доступной механике.', `Здравствуйте! Вам нужна справка от нарколога? Приготовьте, пожалуйста, документ.\n/me подготовил необходимые материалы для проверки\n/do Проверка проведена?\nОформляю справку, одну минуту.`],
+            ['документы', 'Повторная выдача', 'Уточните правила и стоимость в вашей организации.', `Вам нужна повторная выдача документа? Уточните, пожалуйста, какого именно.\nСейчас проверю порядок оформления и стоимость.`],
+            ['помощь', 'Выдача препарата', 'Для гражданского пациента уточните противопоказания по памятке ЦГБ.', `Вам требуется лекарство? Есть ли у вас противопоказания?\n/me подготовил препарат к выдаче\nСейчас передам вам препарат.`],
+            ['помощь', 'Человеку стало плохо', 'Сначала оцените игровую обстановку и безопасность.', `Я врач, сейчас помогу. Что произошло?\n/me подошёл к пострадавшему и оценил его состояние\n/do Пострадавший в сознании?`],
+            ['помощь', 'Первая помощь', 'Не объявляйте успешное лечение за пациента.', `/me подготовил оборудование для оказания помощи\n/me приступил к оказанию первой помощи\n/do Удалось оказать помощь?\nОставайтесь со мной, помощь оказывается.`],
+            ['общение', 'Пациент торопится', 'Спокойный ответ с понятным следующим шагом.', `Понимаю, что вы спешите. Постараемся провести приём как можно быстрее.\nПожалуйста, подготовьте документ.`],
+            ['общение', 'Очередь', 'Объясните порядок без лишнего напряжения.', `Здравствуйте! Я вас вижу. Пожалуйста, дождитесь своей очереди, и я вас приму.\nБлагодарю за ожидание.`],
+            ['общение', 'Отказ или ограничения', 'Используйте, когда услуга недоступна по установленным правилам.', `К сожалению, сейчас я не могу оформить этот документ.\nПожалуйста, обратитесь к профильному сотруднику или уточните условия на стойке.`],
+            ['общение', 'Завершение приёма', 'Простой и доброжелательный финал.', `На этом приём завершён. У вас остались вопросы?\nБерегите себя, хорошего дня!`]
+        ]; let category = 'all'; const container = document.querySelector('#scenegrid'), search = document.querySelector('.search'); function render() { const q = search.value.toLowerCase().trim(); container.innerHTML = ''; data.filter(x => (category === 'all' || x[0] === category) && x.join(' ').toLowerCase().includes(q)).forEach(([cat, title, desc, lines]) => { let card = document.createElement('article'); card.className = 'card'; let tag = document.createElement('span'); tag.className = 'tag'; tag.textContent = cat; let h = document.createElement('h3'); h.textContent = title; let p = document.createElement('p'); p.textContent = desc; let code = document.createElement('div'); code.className = 'code'; code.textContent = lines; let b = document.createElement('button'); b.className = 'copy'; b.textContent = 'Скопировать сцену'; card.append(tag, h, p, code, b); lines.split('\n').filter(Boolean).forEach(line => { let row = document.createElement('div'); row.className = 'line'; let span = document.createElement('span'); span.textContent = line; let btn = document.createElement('button'); btn.className = 'copy'; btn.textContent = 'Копировать'; row.append(span, btn); card.append(row) }); container.append(card) }); document.querySelector('#empty').style.display = container.children.length ? 'none' : 'block' } document.querySelector('.filter').addEventListener('click', e => { if (!e.target.dataset.filter) return; category = e.target.dataset.filter; document.querySelectorAll('.filter button').forEach(b => b.classList.toggle('active', b === e.target)); render() }); search.addEventListener('input', render); document.addEventListener('click', async e => { if (!e.target.matches('.copy')) return; let b = e.target, t = b.parentElement.classList.contains('line') ? b.parentElement.querySelector('span').textContent : b.parentElement.querySelector('.code').textContent; let ok = false; try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(t); ok = true } } catch { } if (!ok) { let a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly', ''); a.style.position = 'fixed'; a.style.top = '0'; a.style.left = '0'; a.style.opacity = '0'; document.body.append(a); a.focus(); a.select(); a.setSelectionRange(0, a.value.length); try { ok = document.execCommand('copy') } catch { } a.remove() } let old = b.dataset.label || b.textContent; b.dataset.label = old; b.textContent = ok ? 'Скопировано ✓' : 'Не удалось'; b.setAttribute('aria-label', ok ? 'Текст скопирован' : 'Не удалось скопировать текст'); setTimeout(() => { b.textContent = old; b.removeAttribute('aria-label') }, 2500) }); render();
+        const mt = document.querySelector('.menu-toggle'), mn = document.querySelector('#main-nav'); mt.addEventListener('click', () => { let open = mt.getAttribute('aria-expanded') !== 'true'; mt.setAttribute('aria-expanded', String(open)); mn.classList.toggle('is-open', open) }); mn.addEventListener('click', e => { if (e.target.closest('a')) { mt.setAttribute('aria-expanded', 'false'); mn.classList.remove('is-open') } }); document.addEventListener('keydown', e => { if (e.key === 'Escape') { mt.setAttribute('aria-expanded', 'false'); mn.classList.remove('is-open') } });
+    </script>
+    <script src="supplement.js"></script>
+    <script src="sections.js"></script>
+    <script src="price-editor.js"></script>
+    <script src="theme.js"></script>
+    <script src="examples.js"></script>
+</body>
+
+</html>
